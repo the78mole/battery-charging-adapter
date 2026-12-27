@@ -1,0 +1,250 @@
+[DOCUMENT]
+MID: 6435439fa4e141c58bf4d0ad246e5c11
+TITLE: Battery Charging Adapter: User requirements
+UID: BCA-USER
+VERSION: @GIT_VERSION (Git branch: @GIT_BRANCH)
+DATE: @GIT_COMMIT_DATETIME
+PREFIX: UR-
+OPTIONS:
+  ENABLE_MID: True
+  VIEW_STYLE: Table
+  NODE_IN_TOC: True
+
+[GRAMMAR]
+IMPORT_FROM_FILE: @bca
+
+[TEXT]
+MID: 09e5ae9f8864423385cc8332a742b892
+STATEMENT: >>>
+Simple boards connect several cells to an RC charger, which charges and measures them. A web UI shows the data of the charger.
+
+This document describes what the user wants to achieve. The system requirements derive the behaviour from it:
+
+- [LINK: BCA-SYS-ARCH]
+- [LINK: BCA-SYS-DEL]
+<<<
+COMMENT: >>>
+[DE] Einfache Platinen verbinden mehrere Zellen mit einem RC-Ladegerät, das sie lädt und misst. Eine Weboberfläche zeigt die Daten des Ladegeräts.
+
+Dieses Dokument beschreibt, was der Nutzer erreichen will. Die Systemanforderungen leiten daraus das Verhalten ab.
+<<<
+
+[REQUIREMENT]
+MID: ff4fa3b7c8114621836323e693d5f31c
+UID: UR-001
+STATUS: Proposed
+STAGE: Base
+TITLE: Charge and measure several cells
+STATEMENT: >>>
+The user must be able to charge and measure several cells with one RC charger by means of a simple board.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Mehrere Zellen laden und messen
+
+Aussage: Der Nutzer muss mit einer einfachen Platine mehrere Zellen an einem RC-Ladegerät laden und messen können.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: 1f800f1bfb4c40709337ced0d512f755
+UID: UR-002
+STATUS: Proposed
+STAGE: Base
+TITLE: Connectors for the iCharger X12
+STATEMENT: >>>
+The boards must have the connectors that fit an iCharger X12.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Anschlüsse für den iCharger X12
+
+Aussage: Die Platinen müssen die passenden Anschlüsse für einen iCharger X12 haben.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: be3b7739955a4726aacf9cdf594a9a3d
+UID: UR-003
+STATUS: Proposed
+STAGE: Base
+TITLE: Use with the iCharger X6
+STATEMENT: >>>
+The boards must also be usable with an iCharger X6.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Betrieb am iCharger X6
+
+Aussage: Die Platinen müssen auch mit einem iCharger X6 verwendbar sein.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: 16e162d8df414a67a2a6260a3f669952
+UID: UR-004
+STATUS: Proposed
+STAGE: Base
+TITLE: AAA cells
+STATEMENT: >>>
+There must be a board for AAA cells.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] AAA-Zellen
+
+Aussage: Es muss eine Platine für AAA-Zellen geben.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: c075fac13c7c4076b767124f9af58d90
+UID: UR-005
+STATUS: Proposed
+STAGE: Base
+TITLE: AA cells
+STATEMENT: >>>
+There must be a board for AA cells.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] AA-Zellen
+
+Aussage: Es muss eine Platine für AA-Zellen geben.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: b6603de824334217bbf3994bc9c0d7d2
+UID: UR-006
+STATUS: Proposed
+STAGE: Base
+TITLE: 18650 cells
+STATEMENT: >>>
+There must be a board for 18650 cells.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] 18650-Zellen
+
+Aussage: Es muss eine Platine für 18650-Zellen geben.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: edfb85ea20f3459392b82c6fcaf3e59b
+UID: UR-007
+STATUS: Proposed
+STAGE: Base
+TITLE: Current values in the browser
+STATEMENT: >>>
+The user must be able to see the current values of the iCharger in a simple web UI.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Aktuelle Werte im Browser
+
+Aussage: Der Nutzer muss die aktuellen Werte des iChargers in einer einfachen Weboberfläche sehen können.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: 0d9a5ad2b7d84d65ba15b94bfa25f3c9
+UID: UR-008
+STATUS: Proposed
+STAGE: Base
+TITLE: Charts in the browser
+STATEMENT: >>>
+The user must be able to see the data of the iCharger as charts in the web UI.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Diagramme im Browser
+
+Aussage: Der Nutzer muss die Daten des iChargers in der Weboberfläche als Diagramme sehen können.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: efdf39e9009b4879aba530d3a24d3b84
+UID: UR-009
+STATUS: Proposed
+STAGE: Base
+TITLE: Control over USB
+STATEMENT: >>>
+The user must be able to use the controls of the iCharger that are available over USB in the web UI.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Steuerung über USB
+
+Aussage: Der Nutzer muss die über USB verfügbaren Bedienfunktionen des iChargers in der Weboberfläche nutzen können.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: a693677f4c5e458d959f3dbdcb00bf21
+UID: UR-010
+STATUS: Proposed
+STAGE: Base
+TITLE: Files ready for use
+STATEMENT: >>>
+The user must be able to download a released version of the boards and order them without own work in KiCad.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Fertige Dateien
+
+Aussage: Der Nutzer muss eine veröffentlichte Version der Platinen herunterladen und ohne eigene Arbeit in KiCad bestellen können.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: 7a362b13d08e4fc7a2cd0bb6a4847a05
+UID: UR-011
+STATUS: Proposed
+STAGE: Base
+TITLE: State of the project
+STATEMENT: >>>
+The user must be able to see on a public page what the project is meant to do and what of it is done.
+<<<
+COMMENT: >>>
+[Claude] Derived from the project description when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Stand des Projekts
+
+Aussage: Der Nutzer muss auf einer öffentlichen Seite sehen können, was das Projekt leisten soll und was davon fertig ist.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<

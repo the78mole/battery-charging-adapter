@@ -1,0 +1,148 @@
+[DOCUMENT]
+MID: 906502dfcf774582aa42277c12a6beb9
+TITLE: Battery Charging Adapter: Architecture of the web UI
+UID: BCA-SYS-ARCH
+VERSION: @GIT_VERSION (Git branch: @GIT_BRANCH)
+DATE: @GIT_COMMIT_DATETIME
+PREFIX: ARCH-
+OPTIONS:
+  ENABLE_MID: True
+  VIEW_STYLE: Table
+  NODE_IN_TOC: True
+
+[GRAMMAR]
+IMPORT_FROM_FILE: @bca
+
+[TEXT]
+MID: 33987611a4d5432c974dab9710b95f8f
+STATEMENT: >>>
+This document describes the parts behind the web UI: a service on a Raspberry Pi, to which the chargers are connected over USB.
+<<<
+COMMENT: >>>
+[DE] Dieses Dokument beschreibt die Teile hinter der Weboberfläche: einen Dienst auf einem Raspberry Pi, an dem die Ladegeräte per USB hängen.
+<<<
+
+[REQUIREMENT]
+MID: 5deee0d6c5f8477d9a41efce76da9dad
+UID: ARCH-001
+STATUS: Agreed
+STAGE: Base
+TITLE: Service on the Raspberry Pi
+STATEMENT: >>>
+A service in Python on a Raspberry Pi must read the chargers over USB.
+<<<
+RATIONALE: >>>
+A web page alone reaches the charger only from the computer it is plugged into, and recording would end when the tab is closed.
+<<<
+COMMENT: >>>
+[Claude] Proposal by Claude, agreed by the78mole on 27.12.2026.
+<<<
+COMMENT: >>>
+[DE] Dienst auf dem Raspberry Pi
+
+Aussage: Ein Dienst in Python auf einem Raspberry Pi muss die Ladegeräte per USB abfragen.
+
+Begründung: Eine reine Webseite erreicht das Ladegerät nur an dem Rechner, an dem es steckt, und die Aufzeichnung würde mit dem Tab enden.
+
+Kommentar: [Claude] Vorschlag von Claude, von the78mole am 27.12.2026 bestätigt.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-007
+
+[REQUIREMENT]
+MID: f4d5db6f3e684cda89a8b005ad8682db
+UID: ARCH-002
+STATUS: Agreed
+STAGE: Base
+TITLE: Stored measurements
+STATEMENT: >>>
+The service must store the measured values in an SQLite database.
+<<<
+COMMENT: >>>
+[Claude] Proposal by Claude, agreed by the78mole on 27.12.2026.
+<<<
+COMMENT: >>>
+[DE] Gespeicherte Messwerte
+
+Aussage: Der Dienst muss die Messwerte in einer SQLite-Datenbank speichern.
+
+Kommentar: [Claude] Vorschlag von Claude, von the78mole am 27.12.2026 bestätigt.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-008
+
+[REQUIREMENT]
+MID: bff3fd0adbe04fe98ebea640df677106
+UID: ARCH-003
+STATUS: Agreed
+STAGE: Base
+TITLE: Web UI from the service
+STATEMENT: >>>
+The service must deliver the web UI and send live values over WebSocket.
+<<<
+COMMENT: >>>
+[Claude] Proposal by Claude, agreed by the78mole on 27.12.2026.
+<<<
+COMMENT: >>>
+[DE] Weboberfläche aus dem Dienst
+
+Aussage: Der Dienst muss die Weboberfläche ausliefern und Live-Werte per WebSocket senden.
+
+Kommentar: [Claude] Vorschlag von Claude, von the78mole am 27.12.2026 bestätigt.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-007
+
+[REQUIREMENT]
+MID: faaff5c775504e10940cf9433f5022d7
+UID: ARCH-004
+STATUS: Agreed
+STAGE: Base
+TITLE: Driver library
+STATEMENT: >>>
+The service must use the library the78mole/icharger for the USB connection.
+<<<
+COMMENT: >>>
+[Claude] Proposal by Claude, agreed by the78mole on 27.12.2026.
+<<<
+COMMENT: >>>
+[DE] Treiberbibliothek
+
+Aussage: Der Dienst muss für die USB-Verbindung die Bibliothek the78mole/icharger nutzen.
+
+Kommentar: [Claude] Vorschlag von Claude, von the78mole am 27.12.2026 bestätigt.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-009
+
+[REQUIREMENT]
+MID: 59107e3f9288428cb9b48b6914574354
+UID: ARCH-005
+STATUS: Agreed
+STAGE: Base
+TITLE: Protected control
+STATEMENT: >>>
+Controlling a charger must require a login. The service must only be reachable in the home network or over VPN.
+<<<
+RATIONALE: >>>
+The service can charge cells from a distance.
+<<<
+COMMENT: >>>
+[Claude] Proposal by Claude, agreed by the78mole on 27.12.2026.
+<<<
+COMMENT: >>>
+[DE] Geschützte Steuerung
+
+Aussage: Die Steuerung eines Ladegeräts muss eine Anmeldung verlangen. Der Dienst darf nur im Heimnetz oder per VPN erreichbar sein.
+
+Begründung: Mit dem Dienst lassen sich Akkus aus der Ferne laden.
+
+Kommentar: [Claude] Vorschlag von Claude, von the78mole am 27.12.2026 bestätigt.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-009

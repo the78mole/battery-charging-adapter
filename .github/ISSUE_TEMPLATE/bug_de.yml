@@ -1,0 +1,38 @@
+name: Fehler melden (Deutsch)
+description: Etwas funktioniert nicht oder nicht wie beschrieben.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du getan, was hast du erwartet, was ist stattdessen geschehen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zum Nachstellen
+      description: >-
+        Issues und Anhänge sind öffentlich. Hänge nichts Vertrauliches an.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Platine oder Version
+      description: Name und Version vom Bestückungsdruck oder das Release, das du nutzt.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Ladegerät und Zellen
+      description: Modell des Ladegeräts (zum Beispiel iCharger X12 oder X6), Zelltyp und Anzahl der Zellen.
+    validations:
+      required: true
+  - type: textarea
+    id: messages
+    attributes:
+      label: Meldungen
+      description: Fehlermeldung des Ladegeräts, Ausgabe der Software. Bei sichtbaren Problemen ein Screenshot oder Foto.

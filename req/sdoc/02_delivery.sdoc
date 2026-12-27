@@ -1,0 +1,184 @@
+[DOCUMENT]
+MID: 7180f57e57964471b77d649ef3b043df
+TITLE: Battery Charging Adapter: Delivery and project page
+UID: BCA-SYS-DEL
+VERSION: @GIT_VERSION (Git branch: @GIT_BRANCH)
+DATE: @GIT_COMMIT_DATETIME
+PREFIX: DEL-
+OPTIONS:
+  ENABLE_MID: True
+  VIEW_STYLE: Table
+  NODE_IN_TOC: True
+
+[GRAMMAR]
+IMPORT_FROM_FILE: @bca
+
+[TEXT]
+MID: 065a37af2b8146408f6f7ad961c3c1a0
+STATEMENT: >>>
+This document describes how the boards reach the user and what the project page on GitHub Pages shows. The tools for this live in ``tools/`` and run in the ``Build`` workflow.
+<<<
+COMMENT: >>>
+[DE] Dieses Dokument beschreibt, wie die Platinen zum Nutzer kommen und was die Projektseite auf GitHub Pages zeigt. Die Werkzeuge dazu liegen in ``tools/`` und laufen im Workflow ``Build``.
+<<<
+
+[REQUIREMENT]
+MID: 3bc4c3c6629840e0909ca525532c69c7
+UID: DEL-001
+STATUS: Implemented
+STAGE: Base
+TITLE: New version for every state
+STATEMENT: >>>
+Every state on ``main`` must result in a new version and a release, computed from the commit messages.
+<<<
+COMMENT: >>>
+[Claude] Taken over from DenLab and km271-wifi when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Neue Version für jeden Stand
+
+Aussage: Jeder Stand auf ``main`` muss eine neue Version und ein Release ergeben, berechnet aus den Commit-Nachrichten.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus DenLab und km271-wifi übernommen.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-010
+
+[REQUIREMENT]
+MID: aa1fc963e5964076a7d204d1a2878149
+UID: DEL-002
+STATUS: Proposed
+STAGE: Base
+TITLE: Production files in the release
+STATEMENT: >>>
+Every release must contain, for every board, an archive with Gerber files, drill files, schematic as PDF and placement data.
+<<<
+COMMENT: >>>
+[Claude] Taken over from DenLab and km271-wifi when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Fertigungsdaten im Release
+
+Aussage: Jedes Release muss für jede Platine ein Archiv mit Gerber-Dateien, Bohrdaten, Schaltplan als PDF und Bestückungsdaten enthalten.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus DenLab und km271-wifi übernommen.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-010
+
+[REQUIREMENT]
+MID: 6f9bf59fc23749e9abf9ce2bb35537c3
+UID: DEL-003
+STATUS: Proposed
+STAGE: Base
+TITLE: Checked boards
+STATEMENT: >>>
+A board with errors in the electrical rules check or in the design rules check must not be released.
+<<<
+COMMENT: >>>
+[Claude] Taken over from DenLab and km271-wifi when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Geprüfte Platinen
+
+Aussage: Eine Platine mit Fehlern in der elektrischen Regelprüfung oder in der Designregelprüfung darf nicht veröffentlicht werden.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus DenLab und km271-wifi übernommen.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-010
+
+[REQUIREMENT]
+MID: 5a3eda194b844d898b334d5b81b1c819
+UID: DEL-010
+STATUS: Verified
+STAGE: Base
+TITLE: Overview page with key figures
+STATEMENT: >>>
+The project page must show the key figures of the project on tiles. Every tile must lead to the details.
+<<<
+COMMENT: >>>
+[Claude] Taken over from DenLab and km271-wifi when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Übersichtsseite mit Kennzahlen
+
+Aussage: Die Projektseite muss die Kennzahlen des Projekts auf Kacheln zeigen. Jede Kachel muss zu den Details führen.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus DenLab und km271-wifi übernommen.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-011
+
+[REQUIREMENT]
+MID: d12d2bac4fc947389ed2807b9f6fbe0c
+UID: DEL-011
+STATUS: Verified
+STAGE: Base
+TITLE: Key figures on the requirements
+STATEMENT: >>>
+The project page must show how many requirements are implemented and how many of them are referenced by code or tests.
+<<<
+COMMENT: >>>
+[Claude] Taken over from DenLab and km271-wifi when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Kennzahlen zu den Anforderungen
+
+Aussage: Die Projektseite muss zeigen, wie viele Anforderungen umgesetzt sind und auf wie viele davon Code oder Tests verweisen.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus DenLab und km271-wifi übernommen.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-011
+
+[REQUIREMENT]
+MID: d0530e4847da4459830850c9c7b927c6
+UID: DEL-012
+STATUS: Verified
+STAGE: Base
+TITLE: Test report
+STATEMENT: >>>
+The project page must show the result of every test.
+<<<
+COMMENT: >>>
+[Claude] Taken over from DenLab and km271-wifi when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Testbericht
+
+Aussage: Die Projektseite muss das Ergebnis jedes Tests zeigen.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus DenLab und km271-wifi übernommen.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-011
+
+[REQUIREMENT]
+MID: 7c8f6a502cb04201b332ec253f08150b
+UID: DEL-013
+STATUS: Verified
+STAGE: Base
+TITLE: Missing inputs
+STATEMENT: >>>
+If a test report or a coverage is missing, the project page must show this instead of omitting it. A failed build of the page must leave an existing page unchanged.
+<<<
+COMMENT: >>>
+[Claude] Taken over from DenLab and km271-wifi when the repository was set up.
+<<<
+COMMENT: >>>
+[DE] Fehlende Eingaben
+
+Aussage: Fehlt ein Testbericht oder eine Testabdeckung, muss die Projektseite das zeigen, statt es wegzulassen. Schlägt der Bau der Seite fehl, muss eine vorhandene Seite unverändert bleiben.
+
+Kommentar: [Claude] Beim Anlegen des Repositorys aus DenLab und km271-wifi übernommen.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-011
