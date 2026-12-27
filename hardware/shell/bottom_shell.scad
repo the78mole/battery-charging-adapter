@@ -14,8 +14,7 @@ board_r = 3;          // corner radius of the board
 // hole that their data sheet asks for.
 insert_d = 4.0;
 insert_depth = 7;     // the floor below stays closed
-boss_d = 8.6;
-post_d = 6;           // supports without a thread
+block_r = 3;          // corner radius of the blocks and supports
 chamfer = 0.6;        // guides the insert into the hole
 
 $fn = 48;
@@ -28,9 +27,22 @@ module plate(size, extra, h) {
 
 // size:     [width, height] of the board
 // holes:    screw holes of the board, each gets an insert
-// posts:    supports below the battery holders
+// blocks:   [x1, y1, x2, y2] of the solid blocks that carry the inserts. A block
+//           that starts at a corner of the board joins the rim there.
+// supports: [x1, y1, x2, y2] of the solid supports without a thread
 // openings: [y, width] of the connectors on the right edge
-module bottom_shell(size, holes, posts, openings) {
+module block(b, h) {
+    translate([b[0], -b[3], 0]) linear_extrude(h)
+        offset(r = block_r) offset(delta = -block_r)
+            square([b[2] - b[0], b[3] - b[1]]);
+}
+
+// Moves the edges of a block that lie on the edge of the board into the rim.
+function into_rim(b, size) = [
+    b[0] <= 0 ? -10 : b[0], b[1] <= 0 ? -10 : b[1],
+    b[2] >= size[0] ? size[0] + 10 : b[2], b[3] >= size[1] ? size[1] + 10 : b[3]];
+
+module bottom_shell(size, holes, blocks, supports, openings) {
     board_z = floor_t + standoff;
     rim_z = board_z + board_t - rim_below_top;
     difference() {
@@ -39,8 +51,11 @@ module bottom_shell(size, holes, posts, openings) {
                 plate(size, gap + wall, rim_z);
                 translate([0, 0, floor_t]) plate(size, gap, rim_z);
             }
-            for (p = holes) translate([p[0], -p[1], 0]) cylinder(d = boss_d, h = board_z);
-            for (p = posts) translate([p[0], -p[1], 0]) cylinder(d = post_d, h = board_z);
+            intersection() {
+                plate(size, gap + wall, board_z);
+                union() for (b = blocks) block(into_rim(b, size), board_z);
+            }
+            for (b = supports) block(b, board_z);
         }
         for (p = holes) translate([p[0], -p[1], board_z - insert_depth]) {
             cylinder(d = insert_d, h = insert_depth + 1);

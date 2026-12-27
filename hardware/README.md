@@ -7,7 +7,7 @@ They have not been built and tested yet.
 
 | Board | Holders | Board size |
 | --- | --- | --- |
-| [`charge-board-18650`](charge-board-18650) | 12 x Keystone 1042 | 178 x 184 mm |
+| [`charge-board-18650`](charge-board-18650) | 6 x Keystone 1048 | 167 x 184 mm |
 | [`charge-board-aa`](charge-board-aa) | 6 x Keystone 1012 | 141 x 155 mm |
 | [`charge-board-aaa`](charge-board-aaa) | 6 x Keystone 1022 | 121 x 151 mm |
 
@@ -42,9 +42,9 @@ the limit of the jumper.
 
 ## Temperature sensors
 
-A TMP35 sits below every two cells. The iCharger has one input, so six small op
-amps pass on the highest of the six voltages: the charger always sees the
-warmest place, 10 mV per degree as with an LM35. The circuit works from 2.7 V to
+A TMP35 sits below every two cells. The iCharger has one input, so a
+maximum selector passes on the highest of the six voltages: the charger always
+sees the warmest place, 10 mV per degree as with an LM35. The circuit works from 2.7 V to
 5.5 V, measures from 10 to 125 degrees Celsius and takes its supply from the
 charger.
 
@@ -54,11 +54,35 @@ Each sensor may be off by 3 degrees (at 25 degrees Celsius).
 
 `TGND` is not connected to the minus of the cells on the board.
 
+### Maximum selector
+
+| Part | Value | Task |
+| --- | --- | --- |
+| `U7`, `U8` A and B | MCP6004-I/SL | six followers, each with its diode inside the feedback loop |
+| `D1` to `D3` | BAV70 | two diodes each, common cathode at `TMAX` |
+| `R7` | 10 k | pulls `TMAX` down |
+| `U8` C, `R8` | 100 R | output buffer, the resistor separates it from the cable |
+| `U8` D | - | not used, follows the buffer |
+| `R1` to `R6`, `C7` to `C12` | 10 k, 100 n | filter at each input, 160 Hz |
+| `C1` to `C6`, `C13`, `C14`, `C15` | 100 n, 1 u at `C15` | supply of the sensors, op amps and connector |
+
+The forward voltage of the diodes does not show at the output. The offset
+voltages of the op amps remain: 4.5 mV each for the selector and the buffer, so
+up to 0.9 degrees together.
+
+For changes to the circuit:
+
+- **No capacitor at `TMAX`.** It sits inside all feedback loops and can make them
+  oscillate, above all while two sensors are equally warm. Filter at the inputs.
+- Keep `TMAX` short, and take the feedback of the buffer before `R8`.
+- With equal temperatures, two op amps share the current through `R7`. The
+  output stays at the higher voltage, there is no switch that could chatter.
+
 ## Bottom shell
 
-`<board>-shell.stl` is ready to print, without supports. It takes six M3
+`<board>-shell.stl` is ready to print and needs no support material. It takes six M3
 heat-set inserts (5.7 mm long, 4.6 mm outer diameter) and M3 x 6 screws. The
-shells need a print area of 184 x 190 mm (18650), 147 x 161 mm (AA) and
+shells need a print area of 173 x 190 mm (18650), 147 x 161 mm (AA) and
 127 x 157 mm (AAA).
 
 To change it, for example for other inserts, edit

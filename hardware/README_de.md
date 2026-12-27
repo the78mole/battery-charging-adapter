@@ -7,7 +7,7 @@ iCharger X12. Sie sind noch nicht aufgebaut und getestet.
 
 | Platine | Halter | Größe |
 | --- | --- | --- |
-| [`charge-board-18650`](charge-board-18650) | 12 x Keystone 1042 | 178 x 184 mm |
+| [`charge-board-18650`](charge-board-18650) | 6 x Keystone 1048 | 167 x 184 mm |
 | [`charge-board-aa`](charge-board-aa) | 6 x Keystone 1012 | 141 x 155 mm |
 | [`charge-board-aaa`](charge-board-aaa) | 6 x Keystone 1022 | 121 x 151 mm |
 
@@ -45,7 +45,7 @@ Grenze des Jumpers.
 ## Temperatursensoren
 
 Unter je zwei Zellen sitzt ein TMP35. Der iCharger hat nur einen Eingang, deshalb
-geben sechs kleine OpAmps die höchste der sechs Spannungen weiter: Das Ladegerät
+gibt ein Maximum-Selektor die höchste der sechs Spannungen weiter: Das Ladegerät
 sieht immer die wärmste Stelle, mit 10 mV pro Grad wie bei einem LM35. Die
 Schaltung arbeitet mit 2,7 V bis 5,5 V, misst von 10 bis 125 °C und wird vom
 Ladegerät versorgt.
@@ -56,11 +56,37 @@ vorsichtig wählen. Jeder Sensor kann um 3 Grad abweichen (bei 25 °C).
 
 `TGND` ist auf der Platine nicht mit dem Minuspol der Zellen verbunden.
 
+### Maximum-Selektor
+
+| Bauteil | Wert | Aufgabe |
+| --- | --- | --- |
+| `U7`, `U8` A und B | MCP6004-I/SL | sechs Spannungsfolger, jeder mit seiner Diode in der Gegenkopplung |
+| `D1` bis `D3` | BAV70 | je zwei Dioden, gemeinsame Kathode an `TMAX` |
+| `R7` | 10 k | zieht `TMAX` nach unten |
+| `U8` C, `R8` | 100 R | Ausgangspuffer, der Widerstand entkoppelt das Kabel |
+| `U8` D | - | ungenutzt, folgt dem Puffer |
+| `R1` bis `R6`, `C7` bis `C12` | 10 k, 100 n | Filter an jedem Eingang, 160 Hz |
+| `C1` bis `C6`, `C13`, `C14`, `C15` | 100 n, `C15` 1 u | Versorgung der Sensoren, der OpAmps und des Steckers |
+
+Die Flussspannung der Dioden erscheint nicht am Ausgang. Es bleiben die
+Offsetspannungen der OpAmps: je 4,5 mV für Selektor und Puffer, zusammen also
+bis zu 0,9 Grad.
+
+Für Änderungen an der Schaltung:
+
+- **Kein Kondensator an `TMAX`.** Er liegt in allen Gegenkopplungen und kann sie
+  zum Schwingen bringen, vor allem bei zwei gleich warmen Sensoren. Gefiltert
+  wird an den Eingängen.
+- `TMAX` kurz halten und die Gegenkopplung des Puffers vor `R8` abgreifen.
+- Bei gleichen Temperaturen teilen sich zwei OpAmps den Strom durch `R7`. Der
+  Ausgang bleibt auf der höheren Spannung, es gibt keinen Schalter, der flattern
+  könnte.
+
 ## Unterschale
 
 `<platine>-shell.stl` ist druckfertig und braucht keine Stützen. Sie nimmt sechs
 M3-Einschmelzmuttern (5,7 mm lang, 4,6 mm Außendurchmesser) und Schrauben M3 x 6
-auf. Die Schalen brauchen eine Druckfläche von 184 x 190 mm (18650),
+auf. Die Schalen brauchen eine Druckfläche von 173 x 190 mm (18650),
 147 x 161 mm (AA) und 127 x 157 mm (AAA).
 
 Für Änderungen, zum Beispiel andere Muttern,
