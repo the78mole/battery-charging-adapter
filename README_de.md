@@ -28,8 +28,10 @@ geplant ist, beschreiben die
 | [`tools/build_site.py`](tools/build_site.py) | Baut die Übersichtsseite für GitHub Pages |
 | [`tests`](tests) | Python-Tests für die Werkzeuge |
 
-Die Weboberfläche bekommt ein eigenes Verzeichnis, sobald ihre Architektur
-entschieden ist.
+Ein Dienst auf einem Raspberry Pi wird die Ladegeräte per USB abfragen, die Werte
+speichern und die Weboberfläche ausliefern. Er bekommt hier ein eigenes
+Verzeichnis. Der USB-Teil kommt aus
+[the78mole/icharger](https://github.com/the78mole/icharger).
 
 ## Versionen und Releases
 

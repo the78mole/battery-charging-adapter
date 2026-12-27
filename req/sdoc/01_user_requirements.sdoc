@@ -20,6 +20,7 @@ Simple boards connect several cells to an RC charger, which charges and measures
 
 This document describes what the user wants to achieve. The system requirements derive the behaviour from it:
 
+- [LINK: BCA-SYS-ARCH]
 - [LINK: BCA-SYS-DEL]
 <<<
 COMMENT: >>>

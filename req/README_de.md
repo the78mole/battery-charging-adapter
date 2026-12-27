@@ -9,6 +9,7 @@ in `req/sdoc`.
 | --- | --- | --- |
 | `01_user_requirements.sdoc` | Was der Nutzer erreichen will | `UR-` |
 | `02_delivery.sdoc` | Releases, Projektseite auf GitHub Pages | `DEL-` |
+| `03_architecture.sdoc` | Dienst auf dem Raspberry Pi hinter der Weboberfläche | `ARCH-` |
 | `grammar.sgra` | Gemeinsame Grammatik aller Dokumente | |
 
 Jede Systemanforderung verweist mit einer `Parent`-Relation auf die

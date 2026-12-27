@@ -27,7 +27,9 @@ describe what is planned.
 | [`tools/build_site.py`](tools/build_site.py) | Builds the overview page for GitHub Pages |
 | [`tests`](tests) | Python tests for the tools |
 
-The web UI gets its own directory as soon as its architecture is decided.
+A service on a Raspberry Pi will read the chargers over USB, store the values and
+deliver the web UI. It gets its own directory here. The USB part comes from
+[the78mole/icharger](https://github.com/the78mole/icharger).
 
 ## Versions and releases
 

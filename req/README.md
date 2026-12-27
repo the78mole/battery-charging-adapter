@@ -9,6 +9,7 @@ documents in `req/sdoc`.
 | --- | --- | --- |
 | `01_user_requirements.sdoc` | What the user wants to achieve | `UR-` |
 | `02_delivery.sdoc` | Releases, project page on GitHub Pages | `DEL-` |
+| `03_architecture.sdoc` | Service on the Raspberry Pi behind the web UI | `ARCH-` |
 | `grammar.sgra` | Grammar shared by all documents | |
 
 Every system requirement references the user requirement it follows from with
