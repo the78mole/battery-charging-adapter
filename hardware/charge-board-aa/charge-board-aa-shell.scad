@@ -17,5 +17,5 @@ bottom_shell(
         [46.29, 1.95, 61.29, 15.95],
         [101, 24.73, 127, 38.23],
         [101, 120.77, 127, 134.77]],
-    openings = [[104.6, 12], [128.7, 38]]  // temperature, balance connector
+    openings = [[128.7, 38]]  // balance connector
 );

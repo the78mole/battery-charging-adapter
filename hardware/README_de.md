@@ -9,7 +9,7 @@ iCharger X12. Sie sind noch nicht aufgebaut und getestet.
 | --- | --- | --- |
 | [`charge-board-18650`](charge-board-18650) | 6 x Keystone 1048 | 167 x 184 mm |
 | [`charge-board-aa`](charge-board-aa) | 6 x Keystone 1012 | 141 x 155 mm |
-| [`charge-board-aaa`](charge-board-aaa) | 6 x Keystone 1022 | 121 x 151 mm |
+| [`charge-board-aaa`](charge-board-aaa) | 6 x Keystone 1022 | 121 x 154 mm |
 
 Höchstens mit 1C laden und entladen, und nie mit mehr als **3 A**. Das ist die
 Grenze des Jumpers.
@@ -31,15 +31,21 @@ Grenze des Jumpers.
   Zellen mit gleichem Ladestand verwenden. NiZn- und Lithium-Zellen in AA- oder
   AAA-Größe nutzen den Stecker.
 - **Balancer-Kabel:** Pin 1 ist der Minuspol von Zelle 1, Pin 13 der Pluspol von
-  Zelle 12. Vor dem ersten Einsatz die Reihenfolge mit der Beschriftung am
-  Ladegerät vergleichen und mit dem Multimeter prüfen. Die Anleitung nennt die
-  Belegung nicht.
+  Zelle 12, in der Reihenfolge der Beschriftung am Ladegerät (`-`, `1`, `2` und
+  so weiter). Ein selbst gebautes Kabel vor dem ersten Einsatz mit dem Multimeter
+  prüfen.
 - **iCharger X6:** Positionen `1S` bis `6S`, mit einem Balancer-Kabel von Pin 1
   bis 7 an `J2` auf den 7-poligen Stecker.
-- **Temperatur:** `J3` (`TEMP`) mit einem Servo-Verlängerungskabel an den
-  Multifunktionsanschluss anschließen: Signal, Plus, Minus. Vor dem ersten
-  Einsatz die Reihenfolge mit der Beschriftung am Ladegerät vergleichen. Die
-  Abschalttemperatur (`Cut-Temp`) wird am Ladegerät eingestellt.
+- **Temperatur:** `J3` (`TEMP`) mit einem einfachen Servo-Verlängerungskabel
+  (Futaba J) an den Temperaturanschluss anschließen. Das Ende mit den Stiften
+  kommt auf die Buchsenleiste der Platine, das andere ins Ladegerät, dort passt
+  die Nase nur in einer Richtung. Die Buchsenleiste auf der Platine hat keine
+  Nase: Die Adern nach den Zeichen `-`, `+` und `S` ausrichten, Minus ist schwarz
+  oder braun. Die Abschalttemperatur (`Cut-Temp`) wird am Ladegerät eingestellt.
+- **`J3` einlöten:** Zuerst das Verlängerungskabel aufstecken und den Stecker
+  flach auf die Platine legen, dann die Buchsenleiste in dieser Höhe verlöten.
+  Sie sitzt etwas über der Platine, weil die Hülle des Steckers um sie
+  herumgreift.
 - Der XT60 auf der Platine ist die Buchse, wie an einem Akkupack. Er sitzt
   25 mm von der Kante entfernt, damit der Stecker des Kabels auf der Platine
   liegt.
@@ -89,7 +95,7 @@ Für Änderungen an der Schaltung:
 `<platine>-shell.stl` ist druckfertig und braucht keine Stützen. Sie nimmt sechs
 M3-Einschmelzmuttern (5,7 mm lang, 4,6 mm Außendurchmesser) und Schrauben M3 x 6
 auf. Die Schalen brauchen eine Druckfläche von 173 x 190 mm (18650),
-147 x 161 mm (AA) und 127 x 157 mm (AAA).
+147 x 161 mm (AA) und 127 x 160 mm (AAA).
 
 Für Änderungen, zum Beispiel andere Muttern,
 [`shell/bottom_shell.scad`](shell/bottom_shell.scad) anpassen und die Dateien

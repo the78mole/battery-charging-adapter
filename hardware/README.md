@@ -9,7 +9,7 @@ They have not been built and tested yet.
 | --- | --- | --- |
 | [`charge-board-18650`](charge-board-18650) | 6 x Keystone 1048 | 167 x 184 mm |
 | [`charge-board-aa`](charge-board-aa) | 6 x Keystone 1012 | 141 x 155 mm |
-| [`charge-board-aaa`](charge-board-aaa) | 6 x Keystone 1022 | 121 x 151 mm |
+| [`charge-board-aaa`](charge-board-aaa) | 6 x Keystone 1022 | 121 x 154 mm |
 
 Charge and discharge with 1C at most, and never with more than **3 A**. That is
 the limit of the jumper.
@@ -29,15 +29,20 @@ the limit of the jumper.
   them and reports error 29xx when it finds voltage at the balance port. It
   then only sees the voltage of the whole row, so use cells of the same type
   and state of charge. NiZn and lithium cells in AA or AAA size use the plug.
-- **Balance cable:** pin 1 is the minus of cell 1, pin 13 the plus of cell 12.
-  Before the first use, compare the order with the marking on the charger and
-  check it with a multimeter. The manual does not give the pinout.
+- **Balance cable:** pin 1 is the minus of cell 1, pin 13 the plus of cell 12, in
+  the order of the marking on the charger (`-`, `1`, `2` and so on). Check a
+  home-made cable with a multimeter before the first use.
 - **iCharger X6:** positions `1S` to `6S`, with a balance cable from pins 1 to
   7 of `J2` to the 7-pin plug.
-- **Temperature:** connect `J3` (`TEMP`) to the multi-function port with a servo
-  extension cable: signal, plus, minus. Before the first use, compare the order
-  with the marking on the charger. Set the cut-off temperature (`Cut-Temp`) in
-  the charger.
+- **Temperature:** connect `J3` (`TEMP`) to the temperature port with a plain
+  servo extension cable (Futaba J). The end with the pins goes onto the socket
+  on the board, the other end into the charger, where the nose fits only one
+  way. The socket on the board has no nose: align the wires with the marks `-`,
+  `+` and `S`, minus is black or brown. Set the cut-off temperature (`Cut-Temp`)
+  in the charger.
+- **Soldering `J3`:** plug in the extension cable first and lay its plug flat on
+  the board, then solder the socket at this height. It sits slightly above the
+  board, because the shell of the plug reaches around it.
 - The XT60 connector on the board is the female one, like on a battery pack. It
   sits 25 mm from the edge, so that the plug of the cable lies on the board.
 
@@ -84,7 +89,7 @@ For changes to the circuit:
 `<board>-shell.stl` is ready to print and needs no support material. It takes six M3
 heat-set inserts (5.7 mm long, 4.6 mm outer diameter) and M3 x 6 screws. The
 shells need a print area of 173 x 190 mm (18650), 147 x 161 mm (AA) and
-127 x 157 mm (AAA).
+127 x 160 mm (AAA).
 
 To change it, for example for other inserts, edit
 [`shell/bottom_shell.scad`](shell/bottom_shell.scad) and export the

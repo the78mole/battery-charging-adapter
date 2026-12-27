@@ -336,15 +336,15 @@ STATUS: Agreed
 STAGE: Base
 TITLE: Cell temperature at the charger
 STATEMENT: >>>
-There must be a temperature sensor below every two cells. The iCharger must get the highest of the temperatures at its one input, as an analog voltage with 10 mV per degree Celsius. The circuit must work with a supply of 2.7 V.
+There must be a temperature sensor below every two cells. The iCharger must get the highest of the temperatures at its one input, as an analog voltage with 10 mV per degree Celsius. The circuit must work with a supply of 2.7 V. A plain servo extension cable (Futaba J) must connect the board and the charger, and its plug must lie on the board.
 <<<
 COMMENT: >>>
-[Claude] Specified by the user. Not measured yet, and the pin order of the input is not confirmed at a charger.
+[Claude] Specified by the user. Not measured yet. The pin order (minus, plus, signal) is confirmed by the marking on the charger.
 <<<
 COMMENT: >>>
 [DE] Zelltemperatur am Ladegerät
 
-Aussage: Unter je zwei Zellen muss ein Temperatursensor sitzen. Der iCharger muss an seinem einen Eingang die höchste der Temperaturen erhalten, als analoge Spannung mit 10 mV pro Grad Celsius. Die Schaltung muss mit einer Versorgung von 2,7 V arbeiten.
+Aussage: Unter je zwei Zellen muss ein Temperatursensor sitzen. Der iCharger muss an seinem einen Eingang die höchste der Temperaturen erhalten, als analoge Spannung mit 10 mV pro Grad Celsius. Die Schaltung muss mit einer Versorgung von 2,7 V arbeiten. Ein einfaches Servo-Verlängerungskabel (Futaba J) muss Platine und Ladegerät verbinden, und sein Stecker muss auf der Platine aufliegen.
 
-Kommentar: [Claude] Vom Nutzer vorgegeben. Noch nicht gemessen, und die Pinreihenfolge des Eingangs ist an keinem Ladegerät bestätigt.
+Kommentar: [Claude] Vom Nutzer vorgegeben. Noch nicht gemessen. Die Pinreihenfolge (Minus, Plus, Signal) ist durch die Beschriftung am Ladegerät bestätigt.
 <<<
