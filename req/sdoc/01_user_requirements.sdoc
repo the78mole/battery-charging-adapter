@@ -32,7 +32,7 @@ Dieses Dokument beschreibt, was der Nutzer erreichen will. Die Systemanforderung
 [REQUIREMENT]
 MID: ff4fa3b7c8114621836323e693d5f31c
 UID: UR-001
-STATUS: Proposed
+STATUS: Implemented
 STAGE: Base
 TITLE: Charge and measure several cells
 STATEMENT: >>>
@@ -52,7 +52,7 @@ Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abg
 [REQUIREMENT]
 MID: 1f800f1bfb4c40709337ced0d512f755
 UID: UR-002
-STATUS: Proposed
+STATUS: Agreed
 STAGE: Base
 TITLE: Connectors for the iCharger X12
 STATEMENT: >>>
@@ -72,7 +72,7 @@ Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abg
 [REQUIREMENT]
 MID: be3b7739955a4726aacf9cdf594a9a3d
 UID: UR-003
-STATUS: Proposed
+STATUS: Agreed
 STAGE: Base
 TITLE: Use with the iCharger X6
 STATEMENT: >>>
@@ -92,7 +92,7 @@ Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abg
 [REQUIREMENT]
 MID: 16e162d8df414a67a2a6260a3f669952
 UID: UR-004
-STATUS: Proposed
+STATUS: Implemented
 STAGE: Base
 TITLE: AAA cells
 STATEMENT: >>>
@@ -112,7 +112,7 @@ Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abg
 [REQUIREMENT]
 MID: c075fac13c7c4076b767124f9af58d90
 UID: UR-005
-STATUS: Proposed
+STATUS: Implemented
 STAGE: Base
 TITLE: AA cells
 STATEMENT: >>>
@@ -132,7 +132,7 @@ Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abg
 [REQUIREMENT]
 MID: b6603de824334217bbf3994bc9c0d7d2
 UID: UR-006
-STATUS: Proposed
+STATUS: Implemented
 STAGE: Base
 TITLE: 18650 cells
 STATEMENT: >>>
@@ -247,4 +247,84 @@ COMMENT: >>>
 Aussage: Der Nutzer muss auf einer öffentlichen Seite sehen können, was das Projekt leisten soll und was davon fertig ist.
 
 Kommentar: [Claude] Beim Anlegen des Repositorys aus der Projektbeschreibung abgeleitet.
+<<<
+
+[REQUIREMENT]
+MID: 5ff6df488fff4cd480e831647a344941
+UID: UR-012
+STATUS: Implemented
+STAGE: Base
+TITLE: Up to twelve cells in series
+STATEMENT: >>>
+One board must hold up to 12 cells in series.
+<<<
+COMMENT: >>>
+[Claude] Specified by the user for the first boards.
+<<<
+COMMENT: >>>
+[DE] Bis zu zwölf Zellen in Reihe
+
+Aussage: Eine Platine muss bis zu 12 Zellen in Reihe aufnehmen.
+
+Kommentar: [Claude] Vom Nutzer für die ersten Platinen vorgegeben.
+<<<
+
+[REQUIREMENT]
+MID: 04e144edffd548069b9bda998d5b9528
+UID: UR-013
+STATUS: Implemented
+STAGE: Base
+TITLE: Choice of the number of cells
+STATEMENT: >>>
+The user must be able to connect the positive contact of the XT60 connector to the positive pole of any cell with jumpers, so that fewer than 12 cells can be charged.
+<<<
+COMMENT: >>>
+[Claude] Specified by the user for the first boards.
+<<<
+COMMENT: >>>
+[DE] Wahl der Zellenzahl
+
+Aussage: Der Nutzer muss den positiven Anschluss des XT60 mit Jumpern an den Pluspol jeder Zelle legen können, damit sich auch weniger als 12 Zellen laden lassen.
+
+Kommentar: [Claude] Vom Nutzer für die ersten Platinen vorgegeben.
+<<<
+
+[REQUIREMENT]
+MID: 0f69355298e7479f908ac07dbaa53ae3
+UID: UR-014
+STATUS: Agreed
+STAGE: Base
+TITLE: Current up to 1C
+STATEMENT: >>>
+The boards must carry charge and discharge currents up to 1C of the usual cells: 3.5 A for 18650 and AA, 1.4 A for AAA.
+<<<
+COMMENT: >>>
+[Claude] 1C was specified by the user. The values in ampere are derived from it. Not measured yet.
+<<<
+COMMENT: >>>
+[DE] Strom bis 1C
+
+Aussage: Die Platinen müssen Lade- und Entladeströme bis 1C der üblichen Zellen tragen: 3,5 A bei 18650 und AA, 1,4 A bei AAA.
+
+Kommentar: [Claude] 1C hat der Nutzer vorgegeben. Die Werte in Ampere sind daraus abgeleitet. Noch nicht gemessen.
+<<<
+
+[REQUIREMENT]
+MID: d3eda5c54f1048ebbace044f0644cb2d
+UID: UR-015
+STATUS: Implemented
+STAGE: Base
+TITLE: Printable bottom shell
+STATEMENT: >>>
+There must be a 3D-printable bottom shell for every board, to which the board is screwed with M3 or M4 heat-set inserts.
+<<<
+COMMENT: >>>
+[Claude] Specified by the user for the first boards.
+<<<
+COMMENT: >>>
+[DE] Druckbare Unterschale
+
+Aussage: Zu jeder Platine muss es eine 3D-druckbare Unterschale geben, in der die Platine mit M3- oder M4-Einschmelzmuttern verschraubt wird.
+
+Kommentar: [Claude] Vom Nutzer für die ersten Platinen vorgegeben.
 <<<

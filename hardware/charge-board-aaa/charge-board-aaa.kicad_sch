@@ -1,0 +1,1827 @@
+(kicad_sch
+(version 20250114)
+(generator "eeschema")
+(generator_version "9.0")
+(uuid "9da90b06-07d8-5c87-90be-8d4c5713d808")
+(paper "A3")
+(title_block (title "AAA charge board, 12 cells in series") (rev "1") (company "the78mole/battery-charging-adapter") (comment 1 "MIT License"))
+(lib_symbols
+(symbol "Device:Fuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "F"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at -1.905 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "fuse"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "*Fuse*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Fuse_0_1"
+			(rectangle
+				(start -0.762 -2.54)
+				(end 0.762 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Fuse_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_02x02_Odd_Even"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 1.27 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x02_Odd_Even"
+			(at 1.27 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x02, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_02x02_Odd_Even_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 3.81 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 0.127)
+				(end 2.54 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 3.81 -2.413)
+				(end 2.54 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x13"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x13"
+			(at 0 -17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x13, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x13_1_1"
+			(rectangle
+				(start -1.27 16.51)
+				(end 1.27 -16.51)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 15.367)
+				(end 0 15.113)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 12.827)
+				(end 0 12.573)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 10.287)
+				(end 0 10.033)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -10.033)
+				(end 0 -10.287)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -12.573)
+				(end 0 -12.827)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -15.113)
+				(end 0 -15.367)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 15.24 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 12.7 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 10.16 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -10.16 0)
+				(length 3.81)
+				(name "Pin_11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -12.7 0)
+				(length 3.81)
+				(name "Pin_12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -15.24 0)
+				(length 3.81)
+				(name "Pin_13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "charge-board-aaa:BatteryHolder_Dual"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "BT"
+			(at 2.54 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BatteryHolder_Dual"
+			(at 2.54 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 1.524 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 1.524 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Holder for two cells, one unit per cell"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "battery cell"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "BatteryHolder_Dual_0_1"
+			(rectangle
+				(start -2.286 1.778)
+				(end 2.286 1.524)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.524 1.016)
+				(end 1.524 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.778) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 0 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 3.048) (xy 1.778 3.048)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.556) (xy 1.27 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+(symbol "BatteryHolder_Dual_1_1"
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+(symbol "BatteryHolder_Dual_2_1"
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+)
+)
+(wire (pts (xy 50.8 266.7) (xy 58.42 266.7)) (stroke (width 0) (type default)) (uuid "451cab5a-339e-5f22-bb04-428f527c94c5"))
+(label "PACK-" (at 58.42 266.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e44214fd-1e03-5d0e-b445-03a3500b32ec"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 256.54 0) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6d7c539d-60ee-5dff-9a0d-67784223c889")
+(property "Reference" "BT1" (at 54.61 255.27 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 257.81 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 256.54 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 256.54 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 256.54 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "3" (uuid "ae1c939f-59ff-5b97-b3d3-32bb2d57b4eb"))(pin "4" (uuid "7c6ff305-c6d7-5e64-a0ee-a4664a49a1a0"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT1") (unit 2)))))
+(text "Cell 1" (exclude_from_sim no) (at 33.02 255.27 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "a8ab6341-ca59-5b07-99d4-fdacf7924350"))
+(wire (pts (xy 50.8 251.46) (xy 50.8 246.38)) (stroke (width 0) (type default)) (uuid "d8a3e347-d7a5-5254-92e6-a62537531a84"))
+(wire (pts (xy 50.8 259.08) (xy 50.8 266.7)) (stroke (width 0) (type default)) (uuid "1c13622e-6fa3-568a-a660-024bdb487ace"))
+(junction (at 50.8 246.38) (diameter 0) (color 0 0 0 0) (uuid "c6d19976-47f1-5666-ad3c-26e486d4df82"))
+(wire (pts (xy 50.8 246.38) (xy 87.63 246.38)) (stroke (width 0) (type default)) (uuid "f3e91eda-5604-5780-aecb-75d98eea0b67"))
+(label "B1" (at 58.42 246.38 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1a074ebb-d409-5e1e-850b-6bb822803347"))
+(symbol (lib_id "Device:Fuse") (at 91.44 246.38 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "16ee44b9-44f3-5312-9350-e003cda4b522")
+(property "Reference" "F1" (at 91.44 241.3 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 243.84 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 246.38 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 246.38 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 246.38 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "45b2afc5-c39c-5325-b248-ebb56bcac1ec"))(pin "2" (uuid "33030d22-04f3-5c93-bfaa-b63cd50bb56c"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F1") (unit 1)))))
+(wire (pts (xy 95.25 246.38) (xy 116.84 246.38)) (stroke (width 0) (type default)) (uuid "55132ebd-29cd-5f96-bb18-2419e51790e7"))
+(label "T1" (at 101.6 246.38 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "607e2b38-a7b6-55e4-9ceb-f040039c23d1"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 246.38 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c0c74c02-d9e0-5312-8a9a-55afab5f05f1")
+(property "Reference" "JP1" (at 123.19 240.03 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "1S" (at 123.19 242.57 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 246.38 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 246.38 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "b25a4bb7-147f-516a-b080-afb292611e9b"))(pin "2" (uuid "ee62fd69-c48b-5858-aa96-1f9dba4fd112"))(pin "3" (uuid "df6ff4c0-490a-5ec6-9911-2c156bf1949a"))(pin "4" (uuid "5356bf4d-bd30-5969-be91-553962d0f479"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP1") (unit 1)))))
+(wire (pts (xy 116.84 246.38) (xy 116.84 248.92)) (stroke (width 0) (type default)) (uuid "76f58427-dd95-5347-aa4b-510f3264280f"))
+(wire (pts (xy 129.54 246.38) (xy 129.54 248.92)) (stroke (width 0) (type default)) (uuid "60737347-a770-5830-a329-8d5cd4ce054f"))
+(junction (at 116.84 246.38) (diameter 0) (color 0 0 0 0) (uuid "471c1a11-99a1-5049-b92a-269a5394fa8e"))
+(junction (at 129.54 246.38) (diameter 0) (color 0 0 0 0) (uuid "80869cc4-7f5b-5029-86ec-3c1710b541ce"))
+(wire (pts (xy 129.54 246.38) (xy 142.24 246.38)) (stroke (width 0) (type default)) (uuid "95bd75b1-1e4c-59f1-a9e7-29398451d058"))
+(wire (pts (xy 142.24 246.38) (xy 142.24 226.06)) (stroke (width 0) (type default)) (uuid "ba0cce80-3f88-5750-bf76-60ca508a8a92"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 236.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "990cd49f-0f33-5a7b-8b60-a9a0f495791b")
+(property "Reference" "BT1" (at 54.61 234.95 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 237.49 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 236.22 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 236.22 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 236.22 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "6df657cc-5418-5ea7-8b06-18023cea5fcb"))(pin "2" (uuid "6689b728-44f6-5fc0-aec6-a5f14f2c97b9"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT1") (unit 1)))))
+(text "Cell 2" (exclude_from_sim no) (at 33.02 234.95 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "682d1a10-2807-5be5-9c86-55c9cdfc106a"))
+(wire (pts (xy 50.8 231.14) (xy 50.8 226.06)) (stroke (width 0) (type default)) (uuid "c8863f91-cf24-5c85-91ae-145faaf88c7f"))
+(wire (pts (xy 50.8 238.76) (xy 50.8 246.38)) (stroke (width 0) (type default)) (uuid "c77116f8-98a4-566b-90ba-7cc891330988"))
+(junction (at 50.8 226.06) (diameter 0) (color 0 0 0 0) (uuid "e8fd4ddc-5503-500c-8869-dd20215cd0fc"))
+(wire (pts (xy 50.8 226.06) (xy 87.63 226.06)) (stroke (width 0) (type default)) (uuid "cc8875a1-dd2b-575b-8057-8aff0e4fc9c3"))
+(label "B2" (at 58.42 226.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5b6c8b2d-8291-5297-b244-6dea3d2ce1c8"))
+(symbol (lib_id "Device:Fuse") (at 91.44 226.06 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e28aa2ee-cc34-5f43-9928-8c959eeaacab")
+(property "Reference" "F2" (at 91.44 220.98 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 223.52 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 226.06 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 226.06 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 226.06 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "b2aa3ab1-d95c-5493-81d1-8a6a5a0b64e1"))(pin "2" (uuid "bff7e3d5-33d2-5333-a3bd-5e76d123372c"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F2") (unit 1)))))
+(wire (pts (xy 95.25 226.06) (xy 116.84 226.06)) (stroke (width 0) (type default)) (uuid "2d0b368d-889c-5fd1-8079-b44c1fa78c69"))
+(label "T2" (at 101.6 226.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "40dd692d-242b-5880-a874-740e04205ee5"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 226.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "047f0bef-80e1-50a7-b1da-336dec3301f1")
+(property "Reference" "JP2" (at 123.19 219.71 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2S" (at 123.19 222.25 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 226.06 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 226.06 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "2887bc8b-8a98-5f59-98d6-ba3039b161ab"))(pin "2" (uuid "3b6e4e93-1e2d-5aa2-b3de-742c59ec4c1d"))(pin "3" (uuid "e2034a1d-d0f8-56c2-9e02-b7afb62ff35d"))(pin "4" (uuid "16389999-5dbd-503e-96d9-6e3078453506"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP2") (unit 1)))))
+(wire (pts (xy 116.84 226.06) (xy 116.84 228.6)) (stroke (width 0) (type default)) (uuid "08402533-44c0-524b-afcf-5584c7589674"))
+(wire (pts (xy 129.54 226.06) (xy 129.54 228.6)) (stroke (width 0) (type default)) (uuid "995a222a-da33-5b72-b97a-7e3034c3b198"))
+(junction (at 116.84 226.06) (diameter 0) (color 0 0 0 0) (uuid "ea716574-9338-5a53-9e49-6bfa547b6371"))
+(junction (at 129.54 226.06) (diameter 0) (color 0 0 0 0) (uuid "00bbcb29-1cb6-5f90-ad09-2c3720df3e62"))
+(wire (pts (xy 129.54 226.06) (xy 142.24 226.06)) (stroke (width 0) (type default)) (uuid "7c8f740a-553e-5280-87c2-54a11ead5ac2"))
+(wire (pts (xy 142.24 226.06) (xy 142.24 205.74)) (stroke (width 0) (type default)) (uuid "9b9bb626-5dfc-5ce7-aaf2-740d1b5ef7b7"))
+(junction (at 142.24 226.06) (diameter 0) (color 0 0 0 0) (uuid "ceb975e2-d70d-5b1c-9384-b1c1d8d3520d"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 215.9 0) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1636312c-4a6a-59ad-bfcd-4072fec89b49")
+(property "Reference" "BT2" (at 54.61 214.63 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 217.17 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 215.9 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 215.9 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 215.9 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "3" (uuid "786daa51-f296-5fc4-9374-419a2d386125"))(pin "4" (uuid "0bce2032-32af-5b57-9ad3-152c6e4c506d"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT2") (unit 2)))))
+(text "Cell 3" (exclude_from_sim no) (at 33.02 214.63 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "9d47ab6a-c5fd-5f48-b2bf-22aba08aaade"))
+(wire (pts (xy 50.8 210.82) (xy 50.8 205.74)) (stroke (width 0) (type default)) (uuid "acd2519d-c3bb-5332-a035-29dc3fe81364"))
+(wire (pts (xy 50.8 218.44) (xy 50.8 226.06)) (stroke (width 0) (type default)) (uuid "3f5b2ee1-662b-5d41-a3e7-d81f913ddac1"))
+(junction (at 50.8 205.74) (diameter 0) (color 0 0 0 0) (uuid "f051e718-5640-5ba1-83c0-6f6a0247961b"))
+(wire (pts (xy 50.8 205.74) (xy 87.63 205.74)) (stroke (width 0) (type default)) (uuid "78add603-abc2-574d-8816-b765a2cd5f54"))
+(label "B3" (at 58.42 205.74 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "724e3e9b-03c2-5bd1-b64e-6bb94ab060dc"))
+(symbol (lib_id "Device:Fuse") (at 91.44 205.74 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9562cf83-3553-5754-a4e0-517c61bca189")
+(property "Reference" "F3" (at 91.44 200.66 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 203.2 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "037b2784-fec4-57fa-8151-2a61e6328235"))(pin "2" (uuid "b0db1f64-3d7d-5b8d-a23a-569d006e8f11"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F3") (unit 1)))))
+(wire (pts (xy 95.25 205.74) (xy 116.84 205.74)) (stroke (width 0) (type default)) (uuid "bad9ac6a-10c5-5bc8-9ba4-45bb6a21a65c"))
+(label "T3" (at 101.6 205.74 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "eb409c94-1dd8-5270-844c-aaeca2d6a6d4"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 205.74 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f7e80906-cde9-5d3b-876e-e086218c8ece")
+(property "Reference" "JP3" (at 123.19 199.39 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "3S" (at 123.19 201.93 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "72f02a46-c26b-5acc-9f69-4cc77057f641"))(pin "2" (uuid "5834f524-941a-5857-b58b-7b547c6f6dce"))(pin "3" (uuid "4e239701-5d7c-598e-83b5-7420c5a9474b"))(pin "4" (uuid "8a1d5b1c-b311-5a73-bf02-f30e05b9c8f9"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP3") (unit 1)))))
+(wire (pts (xy 116.84 205.74) (xy 116.84 208.28)) (stroke (width 0) (type default)) (uuid "02f460ac-358c-5c9f-997b-c983824b6515"))
+(wire (pts (xy 129.54 205.74) (xy 129.54 208.28)) (stroke (width 0) (type default)) (uuid "19dbdc12-c12b-54ad-8747-1deae022074c"))
+(junction (at 116.84 205.74) (diameter 0) (color 0 0 0 0) (uuid "cad87af7-c393-50ab-b793-df364951e747"))
+(junction (at 129.54 205.74) (diameter 0) (color 0 0 0 0) (uuid "75dbf3e5-80c5-5b30-82a8-88b88cfa916b"))
+(wire (pts (xy 129.54 205.74) (xy 142.24 205.74)) (stroke (width 0) (type default)) (uuid "9a28534e-83c0-53ed-97ed-c5b328be95ac"))
+(wire (pts (xy 142.24 205.74) (xy 142.24 185.42)) (stroke (width 0) (type default)) (uuid "9a5a7049-384d-5847-97f7-26aa26a2ec60"))
+(junction (at 142.24 205.74) (diameter 0) (color 0 0 0 0) (uuid "ea123329-fc4f-539c-a543-e27eef78acb7"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 195.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6bf2228d-b95f-5fc6-ac53-912207f09ad1")
+(property "Reference" "BT2" (at 54.61 194.31 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 196.85 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 195.58 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 195.58 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 195.58 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "64f1bea9-18a7-5522-9113-efe4c15901c5"))(pin "2" (uuid "54b733ec-05b1-5736-9bb0-911cb6cd9703"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT2") (unit 1)))))
+(text "Cell 4" (exclude_from_sim no) (at 33.02 194.31 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "e41e07f5-956a-5523-a9f2-933ba90d3168"))
+(wire (pts (xy 50.8 190.5) (xy 50.8 185.42)) (stroke (width 0) (type default)) (uuid "32e40a3a-0648-539e-b98b-05310305a8cd"))
+(wire (pts (xy 50.8 198.12) (xy 50.8 205.74)) (stroke (width 0) (type default)) (uuid "1c00816a-0a12-5483-8593-774bad898bbb"))
+(junction (at 50.8 185.42) (diameter 0) (color 0 0 0 0) (uuid "93cb6114-aa23-54c8-9927-eceb20d1476a"))
+(wire (pts (xy 50.8 185.42) (xy 87.63 185.42)) (stroke (width 0) (type default)) (uuid "e9ce5225-3d85-5b25-be92-55cf0c1a599e"))
+(label "B4" (at 58.42 185.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cdc979ec-801f-52d9-bca7-61781f3bf2cc"))
+(symbol (lib_id "Device:Fuse") (at 91.44 185.42 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "35b8ac01-cb8f-5b18-be8f-e85357a7c1a9")
+(property "Reference" "F4" (at 91.44 180.34 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 182.88 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 185.42 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 185.42 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 185.42 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "e650e068-0894-5750-b2c7-55c0c77c578e"))(pin "2" (uuid "b5b1d5ac-e1f9-5b8f-97ee-4a2c738455b2"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F4") (unit 1)))))
+(wire (pts (xy 95.25 185.42) (xy 116.84 185.42)) (stroke (width 0) (type default)) (uuid "7b686817-87b4-573c-b0c9-e6c108bc8f1d"))
+(label "T4" (at 101.6 185.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "20c02f95-aef5-53a6-9128-1a7cc201de16"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 185.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a6d824f4-ab6d-5d7a-a96b-1c2c2c1cb0c0")
+(property "Reference" "JP4" (at 123.19 179.07 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "4S" (at 123.19 181.61 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 185.42 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 185.42 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "54c8a90e-bac9-5d0a-9bed-7bc0036f6be5"))(pin "2" (uuid "ee277e01-6d3c-54ab-9e97-079dc9cdc77c"))(pin "3" (uuid "3c20ba78-a83d-561c-b694-d3f186d4cf87"))(pin "4" (uuid "7ae81bce-d068-53b4-bd1b-4eb960dc3650"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP4") (unit 1)))))
+(wire (pts (xy 116.84 185.42) (xy 116.84 187.96)) (stroke (width 0) (type default)) (uuid "c2a00f04-7d8c-55f4-b765-99663241bef2"))
+(wire (pts (xy 129.54 185.42) (xy 129.54 187.96)) (stroke (width 0) (type default)) (uuid "53a732b9-6533-52c6-a447-d0f4ad69c5dc"))
+(junction (at 116.84 185.42) (diameter 0) (color 0 0 0 0) (uuid "eefe3a22-7faf-54f8-a8c1-8a63754c0989"))
+(junction (at 129.54 185.42) (diameter 0) (color 0 0 0 0) (uuid "197a0b32-ea30-556e-a952-c1d7c82b8888"))
+(wire (pts (xy 129.54 185.42) (xy 142.24 185.42)) (stroke (width 0) (type default)) (uuid "2e9994e0-01ed-54ee-9d54-981188d2b588"))
+(wire (pts (xy 142.24 185.42) (xy 142.24 165.1)) (stroke (width 0) (type default)) (uuid "ff269d15-0483-5e93-851a-999c57d58735"))
+(junction (at 142.24 185.42) (diameter 0) (color 0 0 0 0) (uuid "e23e17a4-b90b-5a8e-9f35-041752bfbdd0"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 175.26 0) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bd87207e-ff10-5ce1-85eb-d22f4d631799")
+(property "Reference" "BT3" (at 54.61 173.99 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 176.53 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 175.26 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 175.26 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 175.26 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "3" (uuid "003e3a6e-62f3-538c-b496-94962001eefa"))(pin "4" (uuid "6385d566-5ead-580e-8dfa-51ef2984d58b"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT3") (unit 2)))))
+(text "Cell 5" (exclude_from_sim no) (at 33.02 173.99 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "f49b392c-a325-5e8b-b059-0f80862814af"))
+(wire (pts (xy 50.8 170.18) (xy 50.8 165.1)) (stroke (width 0) (type default)) (uuid "5fa2f938-daa8-59fa-9ffc-7b866d24e7d2"))
+(wire (pts (xy 50.8 177.8) (xy 50.8 185.42)) (stroke (width 0) (type default)) (uuid "4d405747-04ed-521a-9111-35dcef18ad52"))
+(junction (at 50.8 165.1) (diameter 0) (color 0 0 0 0) (uuid "805d85a6-4979-57ee-97a1-e9c8fb1f0565"))
+(wire (pts (xy 50.8 165.1) (xy 87.63 165.1)) (stroke (width 0) (type default)) (uuid "3291faf5-6cfa-597b-99e1-c074a2f01b14"))
+(label "B5" (at 58.42 165.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a4390494-7c99-5001-9093-f334c28f546d"))
+(symbol (lib_id "Device:Fuse") (at 91.44 165.1 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9ff8cc1b-b38c-5455-abca-be17fa4c1955")
+(property "Reference" "F5" (at 91.44 160.02 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 162.56 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 165.1 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 165.1 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 165.1 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "a8d008c0-8280-5c80-96a3-f375b2bae3c9"))(pin "2" (uuid "28000895-e1b0-5e45-8765-a81d14dd626e"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F5") (unit 1)))))
+(wire (pts (xy 95.25 165.1) (xy 116.84 165.1)) (stroke (width 0) (type default)) (uuid "e529a33a-cbe4-5c21-b598-f3adecacca19"))
+(label "T5" (at 101.6 165.1 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "99a212df-62e0-5fde-a9b7-b6fb7ed42283"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 165.1 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bf19c3aa-56b8-5c65-9b0b-cb90f9841052")
+(property "Reference" "JP5" (at 123.19 158.75 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "5S" (at 123.19 161.29 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 165.1 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 165.1 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "2bb78085-c074-5c1d-9ed8-8638d3228980"))(pin "2" (uuid "ec716f03-eedf-5d8f-86f7-c8ae7eeac426"))(pin "3" (uuid "b8411abe-81bc-56f2-b947-57ddc44af006"))(pin "4" (uuid "a2344fd8-c669-55d8-bbf1-cbfd294c463d"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP5") (unit 1)))))
+(wire (pts (xy 116.84 165.1) (xy 116.84 167.64)) (stroke (width 0) (type default)) (uuid "f3af02c2-4f88-5294-b7bc-44de5f1cd32e"))
+(wire (pts (xy 129.54 165.1) (xy 129.54 167.64)) (stroke (width 0) (type default)) (uuid "725ea640-b7ef-5c15-a8c8-b1620d45948e"))
+(junction (at 116.84 165.1) (diameter 0) (color 0 0 0 0) (uuid "14f19e99-da2e-5953-a37e-5f0501ec2d02"))
+(junction (at 129.54 165.1) (diameter 0) (color 0 0 0 0) (uuid "b91bfbac-9b89-5987-bd22-050f94af9625"))
+(wire (pts (xy 129.54 165.1) (xy 142.24 165.1)) (stroke (width 0) (type default)) (uuid "1453ffbf-c68e-5e29-88ed-3cd3258f968b"))
+(wire (pts (xy 142.24 165.1) (xy 142.24 144.78)) (stroke (width 0) (type default)) (uuid "8f98e4df-cc53-5af7-b389-a4147315fe17"))
+(junction (at 142.24 165.1) (diameter 0) (color 0 0 0 0) (uuid "a2b27ff0-b83f-5c13-9f85-02b6c4727987"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 154.94 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bb2de327-3833-53d8-bcd3-aa17fdf6fe06")
+(property "Reference" "BT3" (at 54.61 153.67 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 156.21 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 154.94 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 154.94 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 154.94 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "159ca335-5c92-5f26-b4d0-677d32cc95c2"))(pin "2" (uuid "c888d69e-2d15-5eb9-8154-17bd31aa2c67"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT3") (unit 1)))))
+(text "Cell 6" (exclude_from_sim no) (at 33.02 153.67 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "2e996e0e-f52f-55d0-9a8f-aa0982dab17d"))
+(wire (pts (xy 50.8 149.86) (xy 50.8 144.78)) (stroke (width 0) (type default)) (uuid "51ec16db-a8d1-5b03-afef-24e1e10dc9ea"))
+(wire (pts (xy 50.8 157.48) (xy 50.8 165.1)) (stroke (width 0) (type default)) (uuid "ad31a566-223b-5e97-b600-3168e463cea5"))
+(junction (at 50.8 144.78) (diameter 0) (color 0 0 0 0) (uuid "ecded307-b41c-5d26-a7dc-4050fecd5601"))
+(wire (pts (xy 50.8 144.78) (xy 87.63 144.78)) (stroke (width 0) (type default)) (uuid "e7300f2c-598e-585a-8acd-3e81ccd53175"))
+(label "B6" (at 58.42 144.78 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d0a590f4-b8e2-5b94-b252-c4fb4f1ad721"))
+(symbol (lib_id "Device:Fuse") (at 91.44 144.78 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "46467352-2939-54c8-b653-81f06610a58c")
+(property "Reference" "F6" (at 91.44 139.7 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 142.24 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 144.78 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 144.78 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 144.78 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "3d6d7dc3-0d00-5398-b07d-7557561e2a10"))(pin "2" (uuid "8c9cb04e-e748-5a67-8ca6-c399a956ffd3"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F6") (unit 1)))))
+(wire (pts (xy 95.25 144.78) (xy 116.84 144.78)) (stroke (width 0) (type default)) (uuid "91c11a66-d82a-51cf-9a3c-7d8eeca4341e"))
+(label "T6" (at 101.6 144.78 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ba8c641a-9e9d-5664-a572-bc263de98e11"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 144.78 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ac780949-dffe-5320-b488-8afb009660d6")
+(property "Reference" "JP6" (at 123.19 138.43 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "6S" (at 123.19 140.97 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 144.78 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 144.78 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "f128a03e-052f-5012-bb19-ddd09c5d04bf"))(pin "2" (uuid "06d0bb64-9db1-5808-b468-7744b05fa4be"))(pin "3" (uuid "c83ed406-9695-55d3-8b1f-ec081f24453d"))(pin "4" (uuid "1b40fb2e-b366-5121-9274-7cb72facf358"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP6") (unit 1)))))
+(wire (pts (xy 116.84 144.78) (xy 116.84 147.32)) (stroke (width 0) (type default)) (uuid "8e3d85a2-c0bc-5cdb-9a91-02112442502f"))
+(wire (pts (xy 129.54 144.78) (xy 129.54 147.32)) (stroke (width 0) (type default)) (uuid "0dac0309-4edf-5daa-8e71-e62ef7b5d85d"))
+(junction (at 116.84 144.78) (diameter 0) (color 0 0 0 0) (uuid "a2ffa038-26d0-5a94-bcf5-27e9f4280b4e"))
+(junction (at 129.54 144.78) (diameter 0) (color 0 0 0 0) (uuid "28343d8d-44dd-5165-b8f3-c0b4b6e27810"))
+(wire (pts (xy 129.54 144.78) (xy 142.24 144.78)) (stroke (width 0) (type default)) (uuid "84440e66-8c39-57ce-bcd7-8a5161ba482f"))
+(wire (pts (xy 142.24 144.78) (xy 142.24 124.46)) (stroke (width 0) (type default)) (uuid "e5c5dac7-5cad-5050-8759-d74ce4a780f0"))
+(junction (at 142.24 144.78) (diameter 0) (color 0 0 0 0) (uuid "31dec1f0-1aeb-5d00-8af2-4decad4b48a9"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 134.62 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f4aa2658-77cc-5066-99b3-7f0b91ec57ed")
+(property "Reference" "BT4" (at 54.61 133.35 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 135.89 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 134.62 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 134.62 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 134.62 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "34c7323f-9638-5b8e-9d3e-64e713e2e2d6"))(pin "2" (uuid "c78a1c3a-f91c-558c-9419-c727400023ad"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT4") (unit 1)))))
+(text "Cell 7" (exclude_from_sim no) (at 33.02 133.35 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "bd538fcf-ab92-565d-9e45-83deb4325a10"))
+(wire (pts (xy 50.8 129.54) (xy 50.8 124.46)) (stroke (width 0) (type default)) (uuid "272f5e39-9a42-5563-ba3e-60b08b401328"))
+(wire (pts (xy 50.8 137.16) (xy 50.8 144.78)) (stroke (width 0) (type default)) (uuid "4f7f1509-70de-5c82-99b5-b544106db402"))
+(junction (at 50.8 124.46) (diameter 0) (color 0 0 0 0) (uuid "4a54f1ab-fe97-5724-9760-adcef0388c32"))
+(wire (pts (xy 50.8 124.46) (xy 87.63 124.46)) (stroke (width 0) (type default)) (uuid "50b903a6-47a4-566f-8f57-85f5f44847f3"))
+(label "B7" (at 58.42 124.46 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c0d05c3d-1361-5232-85f2-e8c9138cb115"))
+(symbol (lib_id "Device:Fuse") (at 91.44 124.46 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "47594ecd-1940-5f68-8909-d32306f16b31")
+(property "Reference" "F7" (at 91.44 119.38 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 121.92 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 124.46 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 124.46 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 124.46 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "8aa8bde0-059a-5746-9913-ba4e704c4aa9"))(pin "2" (uuid "36ee6266-b0eb-57a6-a42e-99e866c3d749"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F7") (unit 1)))))
+(wire (pts (xy 95.25 124.46) (xy 116.84 124.46)) (stroke (width 0) (type default)) (uuid "c4aa8a07-4e0a-5984-9d3e-9f81a663742d"))
+(label "T7" (at 101.6 124.46 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d7e295dc-0758-5c1b-a655-bfcdefe46729"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 124.46 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1ef600b0-d113-5e98-9ea1-9707c5b9a058")
+(property "Reference" "JP7" (at 123.19 118.11 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "7S" (at 123.19 120.65 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 124.46 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 124.46 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "9ca8cf8e-c383-52f1-bb14-aafd5df69aff"))(pin "2" (uuid "c599670f-4f08-514a-b437-7acf34564489"))(pin "3" (uuid "88626f3b-1538-577a-8749-cdbdaa52c110"))(pin "4" (uuid "b12a7931-c1a5-5977-ba67-7b0ab501ac37"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP7") (unit 1)))))
+(wire (pts (xy 116.84 124.46) (xy 116.84 127)) (stroke (width 0) (type default)) (uuid "167a522a-d968-5892-a28c-3477935a9a75"))
+(wire (pts (xy 129.54 124.46) (xy 129.54 127)) (stroke (width 0) (type default)) (uuid "c8455210-c5db-5f4c-80b7-91c31d04d0f1"))
+(junction (at 116.84 124.46) (diameter 0) (color 0 0 0 0) (uuid "1bc0e184-0034-51b2-a49d-ab4340ffb986"))
+(junction (at 129.54 124.46) (diameter 0) (color 0 0 0 0) (uuid "223b8961-697b-5652-a5df-cadecb4654ab"))
+(wire (pts (xy 129.54 124.46) (xy 142.24 124.46)) (stroke (width 0) (type default)) (uuid "27e46b72-7220-51b3-b342-d9797895b9b6"))
+(wire (pts (xy 142.24 124.46) (xy 142.24 104.14)) (stroke (width 0) (type default)) (uuid "097b2bb2-c1c5-505e-9285-ff0c773e2ac7"))
+(junction (at 142.24 124.46) (diameter 0) (color 0 0 0 0) (uuid "21c03ae0-8cc3-5c20-8ec3-55ae732b1fe9"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 114.3 0) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "91ec6611-7a98-5cfc-9c7f-27f73142ce5b")
+(property "Reference" "BT4" (at 54.61 113.03 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 115.57 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 114.3 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 114.3 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 114.3 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "3" (uuid "ebf32719-b7e4-5f85-8687-b9a99e2e2d8d"))(pin "4" (uuid "15fe89e8-f066-54a1-855b-e247d097e54d"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT4") (unit 2)))))
+(text "Cell 8" (exclude_from_sim no) (at 33.02 113.03 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "22f5e741-366e-5c04-9fbc-f4de395edc08"))
+(wire (pts (xy 50.8 109.22) (xy 50.8 104.14)) (stroke (width 0) (type default)) (uuid "71c51388-4b3e-5263-91c8-d7b6bc845075"))
+(wire (pts (xy 50.8 116.84) (xy 50.8 124.46)) (stroke (width 0) (type default)) (uuid "8020ba43-9b28-5829-8e9f-192c8aecad7f"))
+(junction (at 50.8 104.14) (diameter 0) (color 0 0 0 0) (uuid "19a9ee40-5c38-5796-88ad-236565fba9c0"))
+(wire (pts (xy 50.8 104.14) (xy 87.63 104.14)) (stroke (width 0) (type default)) (uuid "8b079b22-3024-580b-aae0-52f75158aa34"))
+(label "B8" (at 58.42 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c5b4d803-f1f5-5413-9b2d-e18b5a29ee0c"))
+(symbol (lib_id "Device:Fuse") (at 91.44 104.14 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "067af8ac-70e6-5a42-ba4f-087a59a3bc6d")
+(property "Reference" "F8" (at 91.44 99.06 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 101.6 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 104.14 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 104.14 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 104.14 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "95a64c95-264e-59c1-bbf8-d077df5e44d5"))(pin "2" (uuid "f0d56dc9-310b-5e36-81df-4ab261423fc6"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F8") (unit 1)))))
+(wire (pts (xy 95.25 104.14) (xy 116.84 104.14)) (stroke (width 0) (type default)) (uuid "cad3f2b7-8971-568b-8374-b0b09675bb58"))
+(label "T8" (at 101.6 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0cf02ffb-e302-5506-ba26-00b77873860c"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 104.14 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "664d94f6-aaf5-5f8d-ab2d-96c64ed476ba")
+(property "Reference" "JP8" (at 123.19 97.79 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "8S" (at 123.19 100.33 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 104.14 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 104.14 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "56c42a05-d047-5d21-a426-af4dcd059c75"))(pin "2" (uuid "dbd1c7c2-fd2b-5bd1-a358-4a1e7545b030"))(pin "3" (uuid "04010451-fbde-538f-be76-05cd11132e37"))(pin "4" (uuid "25071c5e-18ef-5c39-807a-fd177bb04f6e"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP8") (unit 1)))))
+(wire (pts (xy 116.84 104.14) (xy 116.84 106.68)) (stroke (width 0) (type default)) (uuid "0175adb4-0c34-54d2-b348-b0d3102db5ad"))
+(wire (pts (xy 129.54 104.14) (xy 129.54 106.68)) (stroke (width 0) (type default)) (uuid "d434cb0a-e640-500a-b0f3-bdad0c26d2e4"))
+(junction (at 116.84 104.14) (diameter 0) (color 0 0 0 0) (uuid "e7e5edd0-cd86-5af5-9e5d-f40a673a320e"))
+(junction (at 129.54 104.14) (diameter 0) (color 0 0 0 0) (uuid "e971c8aa-5901-52fd-83d6-992140afb06b"))
+(wire (pts (xy 129.54 104.14) (xy 142.24 104.14)) (stroke (width 0) (type default)) (uuid "698f9808-736c-527f-ade6-d00850502488"))
+(wire (pts (xy 142.24 104.14) (xy 142.24 83.82)) (stroke (width 0) (type default)) (uuid "3e5eef41-5130-562c-99c0-db251e20a1fd"))
+(junction (at 142.24 104.14) (diameter 0) (color 0 0 0 0) (uuid "150ee8e8-d23d-5a4b-a856-1dfcabd92521"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 93.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8d744410-271e-573e-82c4-ae551741f54a")
+(property "Reference" "BT5" (at 54.61 92.71 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 95.25 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 93.98 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 93.98 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 93.98 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "16e3ca6c-a0f5-5f09-916f-51613452ca28"))(pin "2" (uuid "c8daca9c-7c0c-58ec-b6c8-63656e567767"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT5") (unit 1)))))
+(text "Cell 9" (exclude_from_sim no) (at 33.02 92.71 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "c153bf4d-ecc3-5ff5-b0af-c101661dcc47"))
+(wire (pts (xy 50.8 88.9) (xy 50.8 83.82)) (stroke (width 0) (type default)) (uuid "b4dff621-73bd-522b-b72a-d6b69f47865c"))
+(wire (pts (xy 50.8 96.52) (xy 50.8 104.14)) (stroke (width 0) (type default)) (uuid "574d5f35-99cd-55aa-845b-b09606e2aedf"))
+(junction (at 50.8 83.82) (diameter 0) (color 0 0 0 0) (uuid "5416abb3-e91a-504b-bcd0-d04c2fa6a7f2"))
+(wire (pts (xy 50.8 83.82) (xy 87.63 83.82)) (stroke (width 0) (type default)) (uuid "255f3238-4bb7-5a48-aad9-ed0f60804ae0"))
+(label "B9" (at 58.42 83.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1cbfcb85-2d83-5c15-aa7b-81e4bc86acb1"))
+(symbol (lib_id "Device:Fuse") (at 91.44 83.82 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7000ff32-57ea-5776-be13-69ead2a5acce")
+(property "Reference" "F9" (at 91.44 78.74 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 81.28 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 83.82 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 83.82 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 83.82 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "a0524db9-91a8-571c-ba8f-20710eed61df"))(pin "2" (uuid "6e344aef-3b70-5e6f-821e-ab2ea3544e24"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F9") (unit 1)))))
+(wire (pts (xy 95.25 83.82) (xy 116.84 83.82)) (stroke (width 0) (type default)) (uuid "4864e117-83a6-510e-a80f-4e5d4b5d6ae4"))
+(label "T9" (at 101.6 83.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "67312b92-59dd-5f04-8901-5795ff2de481"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "599bf31a-391e-5ba9-bb11-6a1bcdce9a40")
+(property "Reference" "JP9" (at 123.19 77.47 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "9S" (at 123.19 80.01 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 83.82 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 83.82 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "7622249d-ee3e-521a-b155-97bf5a044f22"))(pin "2" (uuid "44619460-3119-59d8-9a20-d10e3ad1ecfd"))(pin "3" (uuid "d00e0ef0-57be-562a-a2dd-0dc54bdd2e4f"))(pin "4" (uuid "541e931c-828e-54fb-929f-701c7a595546"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP9") (unit 1)))))
+(wire (pts (xy 116.84 83.82) (xy 116.84 86.36)) (stroke (width 0) (type default)) (uuid "8f18fcaa-fdc2-5fe3-a4ca-693fe7514b2a"))
+(wire (pts (xy 129.54 83.82) (xy 129.54 86.36)) (stroke (width 0) (type default)) (uuid "8f5fe28d-6263-5120-b397-5423da6a0b7e"))
+(junction (at 116.84 83.82) (diameter 0) (color 0 0 0 0) (uuid "12cbcaaf-f8b3-511b-b7d4-8341eed63114"))
+(junction (at 129.54 83.82) (diameter 0) (color 0 0 0 0) (uuid "79d7bb27-0623-53b8-8bd8-074c9e15f049"))
+(wire (pts (xy 129.54 83.82) (xy 142.24 83.82)) (stroke (width 0) (type default)) (uuid "c3c1ccf3-18a7-5c2c-b97d-3fd73189ea78"))
+(wire (pts (xy 142.24 83.82) (xy 142.24 63.5)) (stroke (width 0) (type default)) (uuid "bdf22577-3346-5d73-8d40-0212416b9f83"))
+(junction (at 142.24 83.82) (diameter 0) (color 0 0 0 0) (uuid "9367bdd0-c76d-5a0f-822f-8c81b5907a54"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 73.66 0) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5a8ef43d-5847-5811-b92d-2d7105a5b2c3")
+(property "Reference" "BT5" (at 54.61 72.39 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 74.93 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 73.66 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 73.66 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 73.66 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "3" (uuid "8c29fe95-a1cf-5ff4-9e75-eb094a4a5b9c"))(pin "4" (uuid "cdb93a8a-91a0-55f5-baaf-cb7fabd3d891"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT5") (unit 2)))))
+(text "Cell 10" (exclude_from_sim no) (at 33.02 72.39 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "79723d47-2079-522a-ba9e-8ff12be30a63"))
+(wire (pts (xy 50.8 68.58) (xy 50.8 63.5)) (stroke (width 0) (type default)) (uuid "34e65382-4c73-5e79-94f0-0d45942b0b60"))
+(wire (pts (xy 50.8 76.2) (xy 50.8 83.82)) (stroke (width 0) (type default)) (uuid "6041b23d-2ae6-5412-9e3c-fcb5d90a8d32"))
+(junction (at 50.8 63.5) (diameter 0) (color 0 0 0 0) (uuid "96ec629e-ae78-5feb-801f-c8e8d9e40f87"))
+(wire (pts (xy 50.8 63.5) (xy 87.63 63.5)) (stroke (width 0) (type default)) (uuid "6c919144-82f9-51c8-8e8a-fe4ebcafaa5c"))
+(label "B10" (at 58.42 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8c5d236b-2de5-5c3e-9d71-10bea1678b33"))
+(symbol (lib_id "Device:Fuse") (at 91.44 63.5 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0cce1d9c-9cdf-56f6-aaab-3ac415db4985")
+(property "Reference" "F10" (at 91.44 58.42 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 60.96 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 63.5 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 63.5 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 63.5 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "52f853b8-e039-5540-80bf-3fe3d5d1790e"))(pin "2" (uuid "0b84a63a-e3ea-5dfe-900f-50ad39cc0295"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F10") (unit 1)))))
+(wire (pts (xy 95.25 63.5) (xy 116.84 63.5)) (stroke (width 0) (type default)) (uuid "112aecd6-b4d5-5e7d-8500-5b1212a435b9"))
+(label "T10" (at 101.6 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0538a0c6-4c3b-515e-8fd7-89d5c637243c"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 63.5 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ee9f8cb7-b4a1-5b02-b66f-dab009f768fb")
+(property "Reference" "JP10" (at 123.19 57.15 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "10S" (at 123.19 59.69 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 63.5 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 63.5 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "94df722b-dab6-5d55-a118-5642d30a65ab"))(pin "2" (uuid "c06adc93-9709-5589-9c18-520e950aac43"))(pin "3" (uuid "a43a69db-f858-5411-ac19-cb3da1bde9ac"))(pin "4" (uuid "7e3a840f-9054-5ea9-8e14-e6bb38d3c735"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP10") (unit 1)))))
+(wire (pts (xy 116.84 63.5) (xy 116.84 66.04)) (stroke (width 0) (type default)) (uuid "65e3f84e-c73e-54d9-ad1b-d0221b80db33"))
+(wire (pts (xy 129.54 63.5) (xy 129.54 66.04)) (stroke (width 0) (type default)) (uuid "6a38f236-6a0c-56fe-8fd5-5f28fdf1e374"))
+(junction (at 116.84 63.5) (diameter 0) (color 0 0 0 0) (uuid "55744a1a-e980-5806-b41c-58a284cfc5f1"))
+(junction (at 129.54 63.5) (diameter 0) (color 0 0 0 0) (uuid "40f38191-65e5-59c7-8189-cba478ad3537"))
+(wire (pts (xy 129.54 63.5) (xy 142.24 63.5)) (stroke (width 0) (type default)) (uuid "f768b49b-f9c5-5eea-8f4f-3e4fae917c3e"))
+(wire (pts (xy 142.24 63.5) (xy 142.24 43.18)) (stroke (width 0) (type default)) (uuid "6884099a-7db7-5daf-a7d4-d1c99fee69e5"))
+(junction (at 142.24 63.5) (diameter 0) (color 0 0 0 0) (uuid "0296c11e-0684-51c8-8280-35e2ca6a8559"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 53.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a2cd6bf1-c8fe-5596-9f76-e423f40d49ee")
+(property "Reference" "BT6" (at 54.61 52.07 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 54.61 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 53.34 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 53.34 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 53.34 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "dd6c7139-a27e-5f9c-8324-a7a1d1661a88"))(pin "2" (uuid "f197496b-ceec-512d-878a-769d224426e6"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT6") (unit 1)))))
+(text "Cell 11" (exclude_from_sim no) (at 33.02 52.07 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "1d486912-d808-5814-a01b-a39dbab983e8"))
+(wire (pts (xy 50.8 48.26) (xy 50.8 43.18)) (stroke (width 0) (type default)) (uuid "738252d7-6cfe-53c7-ac15-1c929d315c05"))
+(wire (pts (xy 50.8 55.88) (xy 50.8 63.5)) (stroke (width 0) (type default)) (uuid "d7e212b9-976f-5ccf-860c-71e6567cb77f"))
+(junction (at 50.8 43.18) (diameter 0) (color 0 0 0 0) (uuid "153f85cf-45da-5824-88f7-3da12cac162d"))
+(wire (pts (xy 50.8 43.18) (xy 87.63 43.18)) (stroke (width 0) (type default)) (uuid "e5fdc782-1b76-577e-947d-79061d2f9964"))
+(label "B11" (at 58.42 43.18 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d15b4613-e765-5633-8940-1a967131a908"))
+(symbol (lib_id "Device:Fuse") (at 91.44 43.18 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f6384769-5851-588a-813b-d1daa336045a")
+(property "Reference" "F11" (at 91.44 38.1 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 40.64 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 43.18 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 43.18 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 43.18 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "bad05013-d99d-5119-8f71-58aab6830955"))(pin "2" (uuid "f494be24-6984-5f09-a99c-052e8869d6dc"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F11") (unit 1)))))
+(wire (pts (xy 95.25 43.18) (xy 116.84 43.18)) (stroke (width 0) (type default)) (uuid "46854fd3-c76f-5ff7-8d0c-90b8e4b52162"))
+(label "T11" (at 101.6 43.18 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b61b9333-7f4f-5a5c-9a6d-75bde08dc4a8"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 43.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e0ff8f69-d9c6-5d51-9503-8678bcd03db1")
+(property "Reference" "JP11" (at 123.19 36.83 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "11S" (at 123.19 39.37 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 43.18 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 43.18 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "01240c69-a28b-58af-8626-752c7d42b241"))(pin "2" (uuid "4094175e-395e-5615-90de-192a9246df31"))(pin "3" (uuid "a29f087c-2fd8-5c43-a7fe-f5e6a55e9554"))(pin "4" (uuid "c8295f36-13fd-500e-827f-87a50cf12b83"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP11") (unit 1)))))
+(wire (pts (xy 116.84 43.18) (xy 116.84 45.72)) (stroke (width 0) (type default)) (uuid "0befa67f-4ebf-50d6-8d3b-2d286d3619c8"))
+(wire (pts (xy 129.54 43.18) (xy 129.54 45.72)) (stroke (width 0) (type default)) (uuid "9e46cb65-3369-53a3-9ae9-24b8df45b672"))
+(junction (at 116.84 43.18) (diameter 0) (color 0 0 0 0) (uuid "e3fd155c-d3c1-545f-96f5-d7aafee371e8"))
+(junction (at 129.54 43.18) (diameter 0) (color 0 0 0 0) (uuid "f7617b7b-a56a-5856-8e2e-866ec23b55d6"))
+(wire (pts (xy 129.54 43.18) (xy 142.24 43.18)) (stroke (width 0) (type default)) (uuid "7e8541c2-ed7b-534e-a64c-32a17863fe87"))
+(wire (pts (xy 142.24 43.18) (xy 142.24 22.86)) (stroke (width 0) (type default)) (uuid "1cc81dcc-2a76-50c5-bc17-7a49b61903ad"))
+(junction (at 142.24 43.18) (diameter 0) (color 0 0 0 0) (uuid "01149c73-5a1b-52e4-9b9f-bcd63167f2c0"))
+(symbol (lib_id "charge-board-aaa:BatteryHolder_Dual") (at 50.8 33.02 0) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "efa5cc13-4e29-5c8d-a7ab-fcc81211a06b")
+(property "Reference" "BT6" (at 54.61 31.75 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "Keystone 1022" (at 54.61 34.29 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA" (at 50.8 33.02 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 50.8 33.02 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "1022" (at 50.8 33.02 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "3" (uuid "808f672f-deb8-546e-8e4c-49f451ee8905"))(pin "4" (uuid "b3a67e46-7ecd-566e-80fd-73b59191f712"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "BT6") (unit 2)))))
+(text "Cell 12" (exclude_from_sim no) (at 33.02 31.75 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "4195cb95-a7f7-5515-84b3-11ac273b797c"))
+(wire (pts (xy 50.8 27.94) (xy 50.8 22.86)) (stroke (width 0) (type default)) (uuid "630b92f3-9174-5e15-8708-1f1fc1bdc052"))
+(wire (pts (xy 50.8 35.56) (xy 50.8 43.18)) (stroke (width 0) (type default)) (uuid "b9c2ea90-e84b-5e4e-bba6-159f668fe1fe"))
+(wire (pts (xy 50.8 22.86) (xy 87.63 22.86)) (stroke (width 0) (type default)) (uuid "3f1c412c-0fb7-53bc-b05b-f53c5d9883ac"))
+(label "B12" (at 58.42 22.86 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1a42433b-d02a-5c6f-b2de-6c604e16b4d4"))
+(symbol (lib_id "Device:Fuse") (at 91.44 22.86 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6af5ceb5-651f-5aec-99ee-e3dfb86e41b8")
+(property "Reference" "F12" (at 91.44 17.78 90) (effects (font (size 1.27 1.27))  ))
+(property "Value" "2A 125V" (at 91.44 20.32 90) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Fuse:Fuse_Littelfuse-NANO2-451_453" (at 91.44 22.86 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 91.44 22.86 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "0451002.MRL" (at 91.44 22.86 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "f09c443b-bce2-5f01-930b-fd9dc087cebb"))(pin "2" (uuid "5a686a12-9e35-574f-bad1-c83a02966ad1"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "F12") (unit 1)))))
+(wire (pts (xy 95.25 22.86) (xy 116.84 22.86)) (stroke (width 0) (type default)) (uuid "b4d573d5-c7c2-5d36-9aab-ef360b2ebc4a"))
+(label "T12" (at 101.6 22.86 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "989ab569-3f84-58f6-b2b4-689490ace5f3"))
+(symbol (lib_id "Connector_Generic:Conn_02x02_Odd_Even") (at 121.92 22.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "afbd93e6-1c8f-59d2-8fe0-ace3986e6d70")
+(property "Reference" "JP12" (at 123.19 16.51 0) (effects (font (size 1.27 1.27))  ))
+(property "Value" "12S" (at 123.19 19.05 0) (effects (font (size 1.27 1.27))  ))
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical" (at 121.92 22.86 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 121.92 22.86 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "cc64a640-5e59-5f07-8dbd-a3a7acec2893"))(pin "2" (uuid "bacb10d3-056e-579b-9801-3dd8a7e25f28"))(pin "3" (uuid "5cca04e5-6c8b-5fea-bd29-f83de7fb40f4"))(pin "4" (uuid "27c3e778-48e7-59f2-96ca-63289548c39f"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "JP12") (unit 1)))))
+(wire (pts (xy 116.84 22.86) (xy 116.84 25.4)) (stroke (width 0) (type default)) (uuid "2dcd1e79-551d-5de3-82a5-18900d9bcc0a"))
+(wire (pts (xy 129.54 22.86) (xy 129.54 25.4)) (stroke (width 0) (type default)) (uuid "c81b66cb-c04b-5b90-b806-4d2a13aecf81"))
+(junction (at 116.84 22.86) (diameter 0) (color 0 0 0 0) (uuid "8369881e-819f-5009-a501-a1c5afc7080e"))
+(junction (at 129.54 22.86) (diameter 0) (color 0 0 0 0) (uuid "68abfaaf-6a67-5919-a34d-84bf0de190fc"))
+(wire (pts (xy 129.54 22.86) (xy 142.24 22.86)) (stroke (width 0) (type default)) (uuid "98a86fa3-5ac2-5693-b0dd-1fcbb2a6b9dd"))
+(label "PACK+" (at 142.24 22.86 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3a96aab8-81bb-513d-a0bc-ecc85f7d9245"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 228.6 60.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "21828722-455d-5635-ad81-3ad901e2caf4")
+(property "Reference" "J1" (at 231.14 60.96 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "XT60PW-F" (at 231.14 63.5 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal" (at 228.6 60.96 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 228.6 60.96 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "XT60PW-F" (at 228.6 60.96 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "4ebe61f7-4102-54e2-80f8-2a9ba83253e7"))(pin "2" (uuid "318a419f-9b3b-5811-b6f2-2f572c150e1b"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "J1") (unit 1)))))
+(wire (pts (xy 223.52 60.96) (xy 208.28 60.96)) (stroke (width 0) (type default)) (uuid "09e943af-9640-5953-b683-618f74425e28"))
+(label "PACK-" (at 208.28 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3241e543-380f-54e6-824a-480475589b5b"))
+(wire (pts (xy 223.52 63.5) (xy 208.28 63.5)) (stroke (width 0) (type default)) (uuid "1644e3ac-985b-514c-81dd-9e21ab2d4f0d"))
+(label "PACK+" (at 208.28 63.5 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "05e92c24-ae8c-5488-bf83-e3d8f4cea969"))
+(symbol (lib_id "Connector_Generic:Conn_01x13") (at 228.6 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fcf2208c-6de0-5dea-aef9-9682f6a54937")
+(property "Reference" "J2" (at 231.14 111.76 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "S13B-XH-A" (at 231.14 114.3 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "Connector_JST:JST_XH_S13B-XH-A_1x13_P2.50mm_Horizontal" (at 228.6 111.76 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 228.6 111.76 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "MPN" "S13B-XH-A" (at 228.6 111.76 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(pin "1" (uuid "77368228-45d7-592d-b0fa-ce093f05c5f9"))(pin "2" (uuid "f84cedec-082a-5a30-9c50-0a2a6ea3789c"))(pin "3" (uuid "375da8a8-d212-5e3d-8706-4f47e5d58bc2"))(pin "4" (uuid "72e5079c-987a-55a2-a5d1-1fb07aa1020f"))(pin "5" (uuid "ee97e0bf-3c74-53d3-b6bc-8e18ebd8901f"))(pin "6" (uuid "af9d5b0e-149d-5fc7-867d-f89a5745f077"))(pin "7" (uuid "0585a40b-f99e-5a21-8023-cdad7e5a2a11"))(pin "8" (uuid "e4b084e1-164e-58c8-9cdf-ba4ec0ed1163"))(pin "9" (uuid "cee3dcb0-6eb6-586a-9a91-54e001f64fc7"))(pin "10" (uuid "6d8a19a6-160b-5913-842a-752b8e06e958"))(pin "11" (uuid "213b173e-d1dc-52c1-a7ea-2e31338913e5"))(pin "12" (uuid "524a11ee-a3cd-5e13-982b-aa1d50498d17"))(pin "13" (uuid "c65d4932-0c08-58ca-80b2-05a514cf9a89"))
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "J2") (unit 1)))))
+(wire (pts (xy 223.52 96.52) (xy 208.28 96.52)) (stroke (width 0) (type default)) (uuid "a03ca859-21fa-594e-ae31-4cd4a706c140"))
+(label "PACK-" (at 208.28 96.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d00ab43d-331f-578d-9855-825e6e00b39e"))
+(wire (pts (xy 223.52 99.06) (xy 208.28 99.06)) (stroke (width 0) (type default)) (uuid "acd240bd-b32c-535b-a832-c46f7a966e03"))
+(label "B1" (at 208.28 99.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3df7f3c9-c2f8-52f5-ad2c-cfaff4c64c43"))
+(wire (pts (xy 223.52 101.6) (xy 208.28 101.6)) (stroke (width 0) (type default)) (uuid "7d3700dd-b0c2-5005-8067-ef64d242348b"))
+(label "B2" (at 208.28 101.6 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "453c95db-8a6c-5001-b75a-954ae2776e70"))
+(wire (pts (xy 223.52 104.14) (xy 208.28 104.14)) (stroke (width 0) (type default)) (uuid "7761bdf7-51c8-5de1-bc85-a3243ba32000"))
+(label "B3" (at 208.28 104.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "748f3847-55a9-553b-aee7-53be94a77052"))
+(wire (pts (xy 223.52 106.68) (xy 208.28 106.68)) (stroke (width 0) (type default)) (uuid "96fe7ed0-1f52-5bc7-9813-025b1c831a05"))
+(label "B4" (at 208.28 106.68 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "73477430-80c8-51aa-9c0f-31ce6b6b1974"))
+(wire (pts (xy 223.52 109.22) (xy 208.28 109.22)) (stroke (width 0) (type default)) (uuid "40359185-4057-506c-ae56-5998601b524a"))
+(label "B5" (at 208.28 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "28b80333-b0c8-55f9-bbd6-65cee86cb9ef"))
+(wire (pts (xy 223.52 111.76) (xy 208.28 111.76)) (stroke (width 0) (type default)) (uuid "63e562fc-7360-5ced-9905-5e1e3b63edb8"))
+(label "B6" (at 208.28 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f329e894-4fb3-533c-8c2e-84988ffc2164"))
+(wire (pts (xy 223.52 114.3) (xy 208.28 114.3)) (stroke (width 0) (type default)) (uuid "0887463e-fa2f-55a7-bcea-f06725e08fe1"))
+(label "B7" (at 208.28 114.3 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ea126d0b-bb0b-598a-98a5-9ec511377d3a"))
+(wire (pts (xy 223.52 116.84) (xy 208.28 116.84)) (stroke (width 0) (type default)) (uuid "723c6f30-9429-553c-9ad4-de3eae780479"))
+(label "B8" (at 208.28 116.84 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b1aad94d-ddb5-5fdf-a957-cd686c300fde"))
+(wire (pts (xy 223.52 119.38) (xy 208.28 119.38)) (stroke (width 0) (type default)) (uuid "6ccb1afa-d0d8-52a8-adc8-1582932f5dce"))
+(label "B9" (at 208.28 119.38 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c6b5fe72-c433-5ccc-ae40-5ac394711f29"))
+(wire (pts (xy 223.52 121.92) (xy 208.28 121.92)) (stroke (width 0) (type default)) (uuid "5df44bc7-24c2-53d6-be35-eddee5adebbd"))
+(label "B10" (at 208.28 121.92 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8fb0b869-e2c5-5c0c-a12e-ba606500f390"))
+(wire (pts (xy 223.52 124.46) (xy 208.28 124.46)) (stroke (width 0) (type default)) (uuid "3e2ff13b-dd82-5de6-b069-14ec0730774a"))
+(label "B11" (at 208.28 124.46 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b610a390-1a7a-557b-a224-70c9818c2e8e"))
+(wire (pts (xy 223.52 127) (xy 208.28 127)) (stroke (width 0) (type default)) (uuid "b0ef38e9-6a5d-52cb-b6f3-2b12de052829"))
+(label "B12" (at 208.28 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d3ef30ac-dc49-5b7c-a184-b149633ae557"))
+(text "Main connector to the charger" (exclude_from_sim no) (at 208.28 50.8 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "d466fc8f-7d8e-5072-8256-e220cabcaba4"))
+(text "Balance connector: pin 1 = minus of cell 1, pin 13 = plus of cell 12" (exclude_from_sim no) (at 208.28 88.9 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "0d34de6c-2ae0-563e-b77a-4fa61a33b363"))
+(text "Cells in series: fill from cell 1 upwards without gaps." (exclude_from_sim no) (at 208.28 152.4 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "e2b53491-cfec-5639-8f68-e9deb66b0715"))
+(text "JP1 to JP12 put PACK+ on the plus pole of the last cell in use." (exclude_from_sim no) (at 208.28 157.48 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "2650fd3a-2859-5db3-bb8b-a873431014bc"))
+(text "Fit two jumpers side by side (1-2 and 3-4) on ONE position only: 3 A each." (exclude_from_sim no) (at 208.28 162.56 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "b4a9238b-0f6f-5a33-9633-774e7ca6c0a3"))
+(text "Two positions at once short the cells between them. The fuses then open." (exclude_from_sim no) (at 208.28 167.64 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "1ce8e5cd-3c65-5f9c-b630-5c52240d7845"))
+(text "1C is the design limit, here max 1.4 A." (exclude_from_sim no) (at 208.28 172.72 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "d7fac8df-66dc-5d2e-829a-b8fe947fa9ff"))
+(text "NiMH and NiCd: do not connect J2, the iCharger refuses it (error 29xx)." (exclude_from_sim no) (at 208.28 177.8 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "2dec67de-27f6-522a-b124-79fa2e7e7ef8"))
+(text "iCharger X6: positions 1S to 6S, balance cable from J2 pins 1 to 7." (exclude_from_sim no) (at 208.28 182.88 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "eaf72d3b-ae5b-5993-b800-915ab2fbbe18"))
+(symbol (lib_id "Mechanical:MountingHole") (at 210.82 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "83cc9e20-2981-5b0c-8c8c-b433ea6d3eeb")
+(property "Reference" "H1" (at 214.63 204.47 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "M3" (at 214.63 207.01 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 210.82 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 210.82 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "H1") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 231.14 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "cd3e6c03-3969-5ed4-9387-72e47caab103")
+(property "Reference" "H2" (at 234.95 204.47 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "M3" (at 234.95 207.01 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 231.14 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 231.14 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "H2") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 251.46 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "d3ccd5f5-0e8d-5d6c-b128-34c8efa4062c")
+(property "Reference" "H3" (at 255.27 204.47 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "M3" (at 255.27 207.01 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 251.46 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 251.46 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "H3") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 271.78 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "9ec08de3-2b8d-5b2d-bc8f-d26cc1ae4d83")
+(property "Reference" "H4" (at 275.59 204.47 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "M3" (at 275.59 207.01 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 271.78 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 271.78 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "H4") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 292.1 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "35313775-3fa9-52d4-96c0-3e553db45898")
+(property "Reference" "H5" (at 295.91 204.47 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "M3" (at 295.91 207.01 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 292.1 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 292.1 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "H5") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 312.42 205.74 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "c53b13b5-77aa-5022-9ea6-c41fbb8dc7c8")
+(property "Reference" "H6" (at 316.23 204.47 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Value" "M3" (at 316.23 207.01 0) (effects (font (size 1.27 1.27)) (justify left) ))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 312.42 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+(property "Datasheet" "~" (at 312.42 205.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+
+(instances (project "charge-board-aaa" (path "/9da90b06-07d8-5c87-90be-8d4c5713d808" (reference "H6") (unit 1)))))
+(sheet_instances (path "/" (page "1")))
+(embedded_fonts no)
+)

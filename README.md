@@ -13,7 +13,8 @@ charger. They are made for the iCharger X12 and are meant to work with the X6 as
 well. A simple web UI is planned that shows current values and charts of the
 charger and offers its USB controls.
 
-**Status:** Just started. There is no board and no software yet. The
+**Status:** The first [boards](hardware/README.md) with a printable shell are
+designed, but not built and tested yet. There is no software yet. The
 [requirements](https://the78mole.github.io/battery-charging-adapter/requirements/)
 describe what is planned.
 
