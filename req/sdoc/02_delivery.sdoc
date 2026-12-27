@@ -48,7 +48,7 @@ RELATIONS:
 [REQUIREMENT]
 MID: aa1fc963e5964076a7d204d1a2878149
 UID: DEL-002
-STATUS: Proposed
+STATUS: Verified
 STAGE: Base
 TITLE: Production files in the release
 STATEMENT: >>>
@@ -71,7 +71,7 @@ RELATIONS:
 [REQUIREMENT]
 MID: 6f9bf59fc23749e9abf9ce2bb35537c3
 UID: DEL-003
-STATUS: Proposed
+STATUS: Verified
 STAGE: Base
 TITLE: Checked boards
 STATEMENT: >>>
@@ -182,3 +182,26 @@ Kommentar: [Claude] Beim Anlegen des Repositorys aus DenLab und km271-wifi über
 RELATIONS:
 - TYPE: Parent
   VALUE: UR-011
+
+[REQUIREMENT]
+MID: 1ed2233abdfc465c84dacb0e8411fc21
+UID: DEL-014
+STATUS: Verified
+STAGE: Base
+TITLE: Printed parts in the release
+STATEMENT: >>>
+The archive of a board must contain the STL files of its printed parts.
+<<<
+COMMENT: >>>
+[Claude] Added with the bottom shell.
+<<<
+COMMENT: >>>
+[DE] Druckteile im Release
+
+Aussage: Das Archiv einer Platine muss die STL-Dateien ihrer Druckteile enthalten.
+
+Kommentar: [Claude] Mit der Unterschale ergänzt.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-010

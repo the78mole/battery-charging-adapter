@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Checks the boards and exports their production files with kicad-cli.
 
-@relation(DEL-002, DEL-003, scope=file)
+@relation(DEL-002, DEL-003, DEL-014, scope=file)
 
 A board is a KiCad project ``hardware/<board>/<board>.kicad_pro``. For every
 board the script runs the electrical rules check (ERC) and the design rules
@@ -10,6 +10,7 @@ check (DRC) and writes ``<board>-<version>.zip`` with:
 - ``gerber/``: Gerber and drill files
 - ``<board>-schematic.pdf``
 - ``<board>-positions.csv``: placement data
+- all ``.stl`` files of the board directory: printed parts such as the shell
 - ``erc.rpt`` and ``drc.rpt``: reports of the checks
 
 Errors in a check make the script fail. Warnings only appear in the reports.
@@ -78,6 +79,8 @@ def export_board(project: Path, version: str, out: Path) -> Path:
         with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as target:
             for file in sorted(p for p in work.rglob("*") if p.is_file()):
                 target.write(file, file.relative_to(work))
+            for part in sorted(project.parent.glob("*.stl")):
+                target.write(part, part.name)
     return archive
 
 

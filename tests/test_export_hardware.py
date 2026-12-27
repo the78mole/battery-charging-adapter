@@ -71,6 +71,14 @@ def test_board_with_errors_fails_but_the_others_are_exported(
     assert "report of bad.kicad_pcb" in captured.out
 
 
+def test_printed_parts_are_in_the_archive(repo: Path) -> None:
+    """@relation(DEL-014, scope=function)"""
+    (repo / "hardware" / "aa" / "aa-shell.stl").write_text("solid shell", encoding="utf-8")
+    assert run(repo) == 0
+    with zipfile.ZipFile(repo / "dist" / "aa-1.2.3.zip") as archive:
+        assert archive.read("aa-shell.stl") == b"solid shell"
+
+
 def test_only_projects_named_like_their_directory_are_boards(repo: Path) -> None:
     """@relation(DEL-002, scope=function)"""
     (repo / "hardware" / "aa" / "test.kicad_pro").write_text("", encoding="utf-8")

@@ -14,8 +14,9 @@ X6 funktionieren. Geplant ist außerdem eine einfache Weboberfläche, die aktuel
 Werte und Diagramme des Ladegeräts zeigt und seine Bedienfunktionen über USB
 anbietet.
 
-**Stand:** Gerade begonnen. Es gibt noch keine Platine und keine Software. Was
-geplant ist, beschreiben die
+**Stand:** Die ersten [Platinen](hardware/README_de.md) mit druckbarer
+Unterschale sind entworfen, aber noch nicht aufgebaut und getestet. Software gibt
+es noch nicht. Was geplant ist, beschreiben die
 [Anforderungen](https://the78mole.github.io/battery-charging-adapter/requirements/).
 
 ## Aufbau
