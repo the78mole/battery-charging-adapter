@@ -276,7 +276,7 @@ STATUS: Implemented
 STAGE: Base
 TITLE: Choice of the number of cells
 STATEMENT: >>>
-The user must be able to connect the positive contact of the XT60 connector to the positive pole of any cell with jumpers, so that fewer than 12 cells can be charged.
+The user must be able to connect the positive contact of the XT60 connector to the positive pole of any cell with one jumper on a two-row pin header, so that fewer than 12 cells can be charged.
 <<<
 COMMENT: >>>
 [Claude] Specified by the user for the first boards.
@@ -284,7 +284,7 @@ COMMENT: >>>
 COMMENT: >>>
 [DE] Wahl der Zellenzahl
 
-Aussage: Der Nutzer muss den positiven Anschluss des XT60 mit Jumpern an den Pluspol jeder Zelle legen können, damit sich auch weniger als 12 Zellen laden lassen.
+Aussage: Der Nutzer muss den positiven Anschluss des XT60 mit einem Jumper auf einer zweireihigen Stiftleiste an den Pluspol jeder Zelle legen können, damit sich auch weniger als 12 Zellen laden lassen.
 
 Kommentar: [Claude] Vom Nutzer für die ersten Platinen vorgegeben.
 <<<
@@ -294,19 +294,19 @@ MID: 0f69355298e7479f908ac07dbaa53ae3
 UID: UR-014
 STATUS: Agreed
 STAGE: Base
-TITLE: Current up to 1C
+TITLE: Current up to 1C and 3 A
 STATEMENT: >>>
-The boards must carry charge and discharge currents up to 1C of the usual cells: 3.5 A for 18650 and AA, 1.4 A for AAA.
+The boards must carry charge and discharge currents up to 1C of the cells, but not more than 3 A.
 <<<
 COMMENT: >>>
-[Claude] 1C was specified by the user. The values in ampere are derived from it. Not measured yet.
+[Claude] Specified by the user. 3 A is the limit of the jumper. Fuses are ruled out by the user because they distort the measurement. Not measured yet.
 <<<
 COMMENT: >>>
-[DE] Strom bis 1C
+[DE] Strom bis 1C und 3 A
 
-Aussage: Die Platinen müssen Lade- und Entladeströme bis 1C der üblichen Zellen tragen: 3,5 A bei 18650 und AA, 1,4 A bei AAA.
+Aussage: Die Platinen müssen Lade- und Entladeströme bis 1C der Zellen tragen, aber höchstens 3 A.
 
-Kommentar: [Claude] 1C hat der Nutzer vorgegeben. Die Werte in Ampere sind daraus abgeleitet. Noch nicht gemessen.
+Kommentar: [Claude] Vom Nutzer vorgegeben. 3 A ist die Grenze des Jumpers. Sicherungen hat der Nutzer ausgeschlossen, weil sie die Messung verfälschen. Noch nicht gemessen.
 <<<
 
 [REQUIREMENT]

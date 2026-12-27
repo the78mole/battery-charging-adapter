@@ -5,24 +5,26 @@
 Drei Platinen nehmen bis zu 12 Zellen in Reihe auf und verbinden sie mit einem
 iCharger X12. Sie sind noch nicht aufgebaut und getestet.
 
-| Platine | Halter | Grenze | Sicherung je Abgriff | Größe |
-| --- | --- | --- | --- | --- |
-| [`charge-board-18650`](charge-board-18650) | 12 x Keystone 1042 | 3,5 A | 5 A (0451005.MRL) | 179 x 184 mm |
-| [`charge-board-aa`](charge-board-aa) | 6 x Keystone 1012 | 3,5 A | 5 A (0451005.MRL) | 142 x 155 mm |
-| [`charge-board-aaa`](charge-board-aaa) | 6 x Keystone 1022 | 1,4 A | 2 A (0451002.MRL) | 122 x 151 mm |
+| Platine | Halter | Größe |
+| --- | --- | --- |
+| [`charge-board-18650`](charge-board-18650) | 12 x Keystone 1042 | 178 x 184 mm |
+| [`charge-board-aa`](charge-board-aa) | 6 x Keystone 1012 | 141 x 155 mm |
+| [`charge-board-aaa`](charge-board-aaa) | 6 x Keystone 1022 | 121 x 151 mm |
+
+Höchstens mit 1C laden und entladen, und nie mit mehr als **3 A**. Das ist die
+Grenze des Jumpers.
 
 ## Eine Platine benutzen
 
 1. Zellen ab Zelle 1 lückenlos einsetzen. Die übrigen Plätze bleiben leer. Die
    Polung wechselt, die Markierungen beachten.
-2. **Zwei** Jumper nebeneinander an der Position mit der Zellenzahl stecken,
-   zum Beispiel `8S`. Ein Jumper trägt 3 A, beide zusammen tragen die 1C.
+2. **Einen** Jumper auf `JP1` an der Position mit der Zellenzahl stecken, zum
+   Beispiel `8S`. Er muss quer über beide Reihen liegen.
 3. Balancer-Stecker (`J2`) anschließen, danach den XT60-Stecker (`J1`).
 
-- **Immer nur eine Jumper-Position.** Zwei Positionen schließen die Zellen
-  dazwischen kurz. Für diesen Fall hat jeder Abgriff eine Sicherung. Sie
-  begrenzt den Schaden und ersetzt keine Sorgfalt: Bei vielen starken Zellen
-  kann der Strom höher sein, als die Sicherung laut Datenblatt trennen kann.
+- **Immer nur ein Jumper.** Ein zweiter Jumper oder einer längs auf der linken
+  Reihe schließt Zellen kurz. Die Platinen haben keine Sicherungen, weil diese
+  die Messung verfälschen würden. Den Jumper nur bei leeren Haltern umstecken.
 - **NiMH und NiCd: Balancer-Stecker nicht anschließen.** Der iCharger balanciert
   sie nicht und meldet Fehler 29xx, wenn am Balancer-Anschluss Spannung
   anliegt. Er sieht dann nur die Spannung der ganzen Reihe, deshalb gleiche
@@ -40,8 +42,8 @@ iCharger X12. Sie sind noch nicht aufgebaut und getestet.
 
 `<platine>-shell.stl` ist druckfertig und braucht keine Stützen. Sie nimmt sechs
 M3-Einschmelzmuttern (5,7 mm lang, 4,6 mm Außendurchmesser) und Schrauben M3 x 6
-auf. Die Schalen brauchen eine Druckfläche von 185 x 190 mm (18650),
-148 x 161 mm (AA) und 128 x 157 mm (AAA).
+auf. Die Schalen brauchen eine Druckfläche von 184 x 190 mm (18650),
+147 x 161 mm (AA) und 127 x 157 mm (AAA).
 
 Für Änderungen, zum Beispiel andere Muttern,
 [`shell/bottom_shell.scad`](shell/bottom_shell.scad) anpassen und die Dateien
