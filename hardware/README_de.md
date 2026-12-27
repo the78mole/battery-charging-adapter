@@ -102,6 +102,14 @@ Für Änderungen, zum Beispiel andere Muttern,
 `<platine>-shell.scad` mit OpenSCAD neu exportieren. Für M4 müssen auch die
 Löcher in der Platine größer werden.
 
+## 3D-Modelle
+
+Für die Batteriehalter und die XT60PW-F hat KiCad keine Modelle. Sie liegen in
+[`3dmodels/`](3dmodels) und sind mit [`make_models.py`](3dmodels/make_models.py)
+nach den Zeichnungen der Hersteller gebaut. Sie sind vereinfacht: Außenmaße,
+Kontakte und Stifte entsprechen den Zeichnungen, der Rest ist geschätzt. Alle
+anderen Modelle kommen aus der KiCad-Bibliothek (`kicad-packages3d`).
+
 ## Eine Platine hinzufügen
 
 Jede Platine ist ein eigenes KiCad-Projekt. Verzeichnis, Projekt, Schaltplan und

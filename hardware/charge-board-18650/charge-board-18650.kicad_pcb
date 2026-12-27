@@ -1578,6 +1578,17 @@
 			(uuid "3d3c207b-1fd3-42bd-816b-d593aa7a8723")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1048_2x18650.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
 		(layer "F.Cu")
@@ -2031,6 +2042,17 @@
 			(uuid "384dd908-7f54-4ed9-b4f1-790d45550845")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1048_2x18650.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
@@ -2583,6 +2605,17 @@
 			(uuid "e5b0af05-78a6-4ad0-a437-6b6f5dd2eaf5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1048_2x18650.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_JST:JST_XH_S13B-XH-A_1x13_P2.50mm_Horizontal"
 		(layer "F.Cu")
@@ -4113,6 +4146,17 @@
 			(uuid "7c762eaa-1451-4c2d-b7b4-f41aa01accc0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1048_2x18650.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
@@ -4804,6 +4848,17 @@
 			(uuid "93e7cafe-89f9-4961-8503-e5d039fd98c2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1048_2x18650.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal"
 		(layer "F.Cu")
@@ -5179,7 +5234,7 @@
 			(uuid "87c5c030-94c4-450b-94a1-aaee66de6f7e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-F_1x02_P7.20mm_Horizontal.step"
+		(model "${KIPRJMOD}/../3dmodels/AMASS_XT60PW-F_1x02_P7.20mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5643,6 +5698,17 @@
 			(uuid "aaad003e-3985-43ab-8a85-bc97f7fed933")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1048_2x18650.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "B.Cu")

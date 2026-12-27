@@ -403,4 +403,15 @@
 		(uuid "8a245ffc-dcc5-4519-ae44-0d2747881da7")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1022_2xAAA.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

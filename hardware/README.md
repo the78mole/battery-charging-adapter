@@ -96,6 +96,14 @@ To change it, for example for other inserts, edit
 `<board>-shell.scad` files again with OpenSCAD. M4 also needs larger holes in
 the board.
 
+## 3D models
+
+KiCad does not have models of the battery holders and the XT60PW-F. They are in
+[`3dmodels/`](3dmodels), built from the drawings of the manufacturers with
+[`make_models.py`](3dmodels/make_models.py). They are simplified: outer
+dimensions, contacts and pins match the drawings, the rest is estimated. All
+other models come from the KiCad library (`kicad-packages3d`).
+
 ## Adding a board
 
 Every board is a KiCad project of its own. The directory, the project, the

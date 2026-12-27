@@ -615,6 +615,17 @@
 			(uuid "e7f11b07-c429-4d33-93a6-a0851af183ca")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1022_2xAAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "charge-board-aaa:BatteryHolder_Keystone_1022_2xAAA"
 		(layer "F.Cu")
@@ -1040,6 +1051,17 @@
 			(uuid "e59579d5-c92d-4a79-bdae-8f16635f0aaa")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1022_2xAAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_2x12_P2.54mm_Vertical"
 		(layer "F.Cu")
@@ -2740,6 +2762,17 @@
 			(uuid "e5361ee7-cb9a-4f06-b4b4-f8a221b38e7f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1022_2xAAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
@@ -3264,6 +3297,17 @@
 			(uuid "2d76a802-efd6-4cb6-86fc-c32e70559118")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1022_2xAAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Horizontal"
 		(layer "F.Cu")
@@ -4376,7 +4420,7 @@
 			(uuid "9dbbe9ee-22cb-4913-bf66-4fca96fe8b39")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-F_1x02_P7.20mm_Horizontal.step"
+		(model "${KIPRJMOD}/../3dmodels/AMASS_XT60PW-F_1x02_P7.20mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4812,6 +4856,17 @@
 			(uuid "9af025e5-d3f2-435c-8334-f33b1d250ceb")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1022_2xAAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -5475,6 +5530,17 @@
 			(uuid "14b71215-a6f4-41a8-97ca-beb8c6a93fe3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1022_2xAAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "B.Cu")

@@ -1270,6 +1270,17 @@
 			(uuid "f87c92c6-3a10-4520-a9fa-36a404d4246b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1012_2xAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
@@ -1744,7 +1755,7 @@
 			(uuid "5b9bc381-e54f-419a-9504-13b825b649f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60PW-F_1x02_P7.20mm_Horizontal.step"
+		(model "${KIPRJMOD}/../3dmodels/AMASS_XT60PW-F_1x02_P7.20mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2840,6 +2851,17 @@
 			(uuid "1c33b415-70e2-4aa2-a855-64ce15abb3a0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1012_2xAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "charge-board-aa:BatteryHolder_Keystone_1012_2xAA"
 		(layer "F.Cu")
@@ -3265,6 +3287,17 @@
 			(uuid "48f266fe-71bb-4b80-b397-4437171e390a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1012_2xAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "charge-board-aa:BatteryHolder_Keystone_1012_2xAA"
 		(layer "F.Cu")
@@ -3690,6 +3723,17 @@
 			(uuid "f01e5206-bd7f-432f-a5b9-dc4025ec6669")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1012_2xAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "charge-board-aa:BatteryHolder_Keystone_1012_2xAA"
 		(layer "F.Cu")
@@ -4115,6 +4159,17 @@
 			(uuid "cae5dd9a-c82b-4184-a5d2-cb440c27fa44")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1012_2xAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Horizontal"
 		(layer "F.Cu")
@@ -5178,6 +5233,17 @@
 			(uuid "2e333e5e-ae80-47e1-a4d9-e095f4516ef1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../3dmodels/BatteryHolder_Keystone_1012_2xAA.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
