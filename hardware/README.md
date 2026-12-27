@@ -58,7 +58,7 @@ The sensors measure through the board. The reading therefore follows the cell
 with a delay and stays below its real temperature, so choose a cautious cut-off.
 Each sensor may be off by 3 degrees (at 25 degrees Celsius).
 
-`TGND` is not connected to the minus of the cells on the board.
+`GND` is not connected to the minus of the cells on the board.
 
 ### Maximum selector
 

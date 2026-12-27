@@ -62,7 +62,7 @@ Die Sensoren messen durch die Platine. Der Wert folgt der Zelle also verzögert
 und bleibt unter ihrer wirklichen Temperatur, die Abschaltgrenze deshalb
 vorsichtig wählen. Jeder Sensor kann um 3 Grad abweichen (bei 25 °C).
 
-`TGND` ist auf der Platine nicht mit dem Minuspol der Zellen verbunden.
+`GND` ist auf der Platine nicht mit dem Minuspol der Zellen verbunden.
 
 ### Maximum-Selektor
 
