@@ -9,6 +9,7 @@
 	(paper "A4")
 	(title_block
 		(title "AA charge board, 12 cells in series")
+		(date "2026-12-27")
 		(rev "1")
 		(company "the78mole/battery-charging-adapter")
 	)
@@ -13096,6 +13097,39 @@
 		(layer "Edge.Cuts")
 		(uuid "bdc09243-9730-4b03-9b83-876655184845")
 	)
+	(gr_text "the78mole"
+		(at 155 53 0)
+		(layer "F.SilkS")
+		(uuid "c1024f49-690b-5513-8591-73782e74ef95")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "battery-charging-adapter"
+		(at 155 56.4 0)
+		(layer "F.SilkS")
+		(uuid "da2b2f03-2214-5688-b146-86972dfb52c3")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "rev ${REVISION}  ${ISSUE_DATE}"
+		(at 155 59.6 0)
+		(layer "F.SilkS")
+		(uuid "345de9c0-0b93-5069-8d5d-f6b1b0d9d36a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.22)
+			)
+		)
+	)
 	(gr_text "NiMH: no balance plug"
 		(at 157.2 148.7 90)
 		(layer "F.SilkS")
@@ -13437,7 +13471,7 @@
 			)
 		)
 	)
-	(gr_text "AA x 12  rev 1"
+	(gr_text "AA x 12"
 		(at 148 24 0)
 		(layer "F.SilkS")
 		(uuid "ccc3db07-2461-4308-b600-3eb877e0e23b")

@@ -9,6 +9,7 @@
 	(paper "A4")
 	(title_block
 		(title "18650 charge board, 12 cells in series")
+		(date "2026-12-27")
 		(rev "1")
 		(company "the78mole/battery-charging-adapter")
 	)
@@ -13264,6 +13265,39 @@
 		(layer "Edge.Cuts")
 		(uuid "2c6370d0-fbdd-4dd4-a34b-2ce60b8d0e2b")
 	)
+	(gr_text "the78mole"
+		(at 181.2 53 0)
+		(layer "F.SilkS")
+		(uuid "a6dd60ae-07d8-5db8-9aa9-1138dffc1a6f")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "battery-charging-adapter"
+		(at 181.2 56.4 0)
+		(layer "F.SilkS")
+		(uuid "9484e3cf-b9c2-5868-bba7-07012a767e4f")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "rev ${REVISION}  ${ISSUE_DATE}"
+		(at 181.2 59.6 0)
+		(layer "F.SilkS")
+		(uuid "48d8b156-f0e3-5faf-af40-f5e7571c1a63")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.22)
+			)
+		)
+	)
 	(gr_text "S"
 		(at 166.6 141.11 0)
 		(layer "F.SilkS")
@@ -13594,7 +13628,7 @@
 			)
 		)
 	)
-	(gr_text "18650 x 12  rev 1"
+	(gr_text "18650 x 12"
 		(at 174.2 24 0)
 		(layer "F.SilkS")
 		(uuid "3da45606-a67d-41be-a887-96a5acd08880")

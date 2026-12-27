@@ -6,6 +6,7 @@
 	(paper "A2")
 	(title_block
 		(title "18650 charge board, 12 cells in series")
+		(date "2026-12-27")
 		(rev "1")
 		(company "the78mole/battery-charging-adapter")
 		(comment 1 "MIT License")
