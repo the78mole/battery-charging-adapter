@@ -40,7 +40,9 @@ Grenze des Jumpers.
   Multifunktionsanschluss anschließen: Signal, Plus, Minus. Vor dem ersten
   Einsatz die Reihenfolge mit der Beschriftung am Ladegerät vergleichen. Die
   Abschalttemperatur (`Cut-Temp`) wird am Ladegerät eingestellt.
-- Der XT60 auf der Platine ist die Buchse, wie an einem Akkupack.
+- Der XT60 auf der Platine ist die Buchse, wie an einem Akkupack. Er sitzt
+  25 mm von der Kante entfernt, damit der Stecker des Kabels auf der Platine
+  liegt.
 
 ## Temperatursensoren
 

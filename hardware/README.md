@@ -38,7 +38,8 @@ the limit of the jumper.
   extension cable: signal, plus, minus. Before the first use, compare the order
   with the marking on the charger. Set the cut-off temperature (`Cut-Temp`) in
   the charger.
-- The XT60 connector on the board is the female one, like on a battery pack.
+- The XT60 connector on the board is the female one, like on a battery pack. It
+  sits 25 mm from the edge, so that the plug of the cable lies on the board.
 
 ## Temperature sensors
 
