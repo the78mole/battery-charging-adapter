@@ -36,7 +36,25 @@ Grenze des Jumpers.
   Belegung nicht.
 - **iCharger X6:** Positionen `1S` bis `6S`, mit einem Balancer-Kabel von Pin 1
   bis 7 an `J2` auf den 7-poligen Stecker.
+- **Temperatur:** `J3` (`TEMP`) mit einem Servo-Verlängerungskabel an den
+  Multifunktionsanschluss anschließen: Signal, Plus, Minus. Vor dem ersten
+  Einsatz die Reihenfolge mit der Beschriftung am Ladegerät vergleichen. Die
+  Abschalttemperatur (`Cut-Temp`) wird am Ladegerät eingestellt.
 - Der XT60 auf der Platine ist die Buchse, wie an einem Akkupack.
+
+## Temperatursensoren
+
+Unter je zwei Zellen sitzt ein TMP35. Der iCharger hat nur einen Eingang, deshalb
+geben sechs kleine OpAmps die höchste der sechs Spannungen weiter: Das Ladegerät
+sieht immer die wärmste Stelle, mit 10 mV pro Grad wie bei einem LM35. Die
+Schaltung arbeitet mit 2,7 V bis 5,5 V, misst von 10 bis 125 °C und wird vom
+Ladegerät versorgt.
+
+Die Sensoren messen durch die Platine. Der Wert folgt der Zelle also verzögert
+und bleibt unter ihrer wirklichen Temperatur, die Abschaltgrenze deshalb
+vorsichtig wählen. Jeder Sensor kann um 3 Grad abweichen (bei 25 °C).
+
+`TGND` ist auf der Platine nicht mit dem Minuspol der Zellen verbunden.
 
 ## Unterschale
 

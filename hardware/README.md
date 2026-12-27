@@ -34,7 +34,25 @@ the limit of the jumper.
   check it with a multimeter. The manual does not give the pinout.
 - **iCharger X6:** positions `1S` to `6S`, with a balance cable from pins 1 to
   7 of `J2` to the 7-pin plug.
+- **Temperature:** connect `J3` (`TEMP`) to the multi-function port with a servo
+  extension cable: signal, plus, minus. Before the first use, compare the order
+  with the marking on the charger. Set the cut-off temperature (`Cut-Temp`) in
+  the charger.
 - The XT60 connector on the board is the female one, like on a battery pack.
+
+## Temperature sensors
+
+A TMP35 sits below every two cells. The iCharger has one input, so six small op
+amps pass on the highest of the six voltages: the charger always sees the
+warmest place, 10 mV per degree as with an LM35. The circuit works from 2.7 V to
+5.5 V, measures from 10 to 125 degrees Celsius and takes its supply from the
+charger.
+
+The sensors measure through the board. The reading therefore follows the cell
+with a delay and stays below its real temperature, so choose a cautious cut-off.
+Each sensor may be off by 3 degrees (at 25 degrees Celsius).
+
+`TGND` is not connected to the minus of the cells on the board.
 
 ## Bottom shell
 

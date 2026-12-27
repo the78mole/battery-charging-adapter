@@ -328,3 +328,23 @@ Aussage: Zu jeder Platine muss es eine 3D-druckbare Unterschale geben, in der di
 
 Kommentar: [Claude] Vom Nutzer für die ersten Platinen vorgegeben.
 <<<
+
+[REQUIREMENT]
+MID: ce5f6b003b574b45951f3ba56898c9e2
+UID: UR-016
+STATUS: Agreed
+STAGE: Base
+TITLE: Cell temperature at the charger
+STATEMENT: >>>
+There must be a temperature sensor below every two cells. The iCharger must get the highest of the temperatures at its one input, as an analog voltage with 10 mV per degree Celsius. The circuit must work with a supply of 2.7 V.
+<<<
+COMMENT: >>>
+[Claude] Specified by the user. Not measured yet, and the pin order of the input is not confirmed at a charger.
+<<<
+COMMENT: >>>
+[DE] Zelltemperatur am Ladegerät
+
+Aussage: Unter je zwei Zellen muss ein Temperatursensor sitzen. Der iCharger muss an seinem einen Eingang die höchste der Temperaturen erhalten, als analoge Spannung mit 10 mV pro Grad Celsius. Die Schaltung muss mit einer Versorgung von 2,7 V arbeiten.
+
+Kommentar: [Claude] Vom Nutzer vorgegeben. Noch nicht gemessen, und die Pinreihenfolge des Eingangs ist an keinem Ladegerät bestätigt.
+<<<
