@@ -125,6 +125,10 @@ have their own tracks, which start at the contacts of the cell holders. This dro
 therefore does not reach the measurement of the single cells: the calculated
 error is at most 7 mV at 3 A.
 
+The balance lines are 1 mm wide and laid out for 2 A, the maximum balance current
+of the iCharger X12. Power tracks change the layer through five vias, balance
+lines through three.
+
 ## Bottom shell
 
 `<board>-shell.stl` is ready to print and needs no support material. It takes six M3

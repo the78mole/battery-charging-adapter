@@ -134,6 +134,10 @@ Balancer-Leitungen haben eigene Bahnen, die an den Kontakten der Zellhalter
 beginnen. Dieser Spannungsabfall geht deshalb nicht in die Messung der einzelnen
 Zellen ein: Der gerechnete Fehler beträgt höchstens 7 mV bei 3 A.
 
+Die Balancer-Leitungen sind 1 mm breit und für 2 A ausgelegt, den größten
+Balancerstrom des iCharger X12. Power-Leitungen wechseln die Lage über fünf
+Dukos, Balancer-Leitungen über drei.
+
 ## Unterschale
 
 `<platine>-shell.stl` ist druckfertig und braucht keine Stützen. Sie nimmt sechs
