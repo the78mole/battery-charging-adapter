@@ -132,7 +132,7 @@ Die Leiterbahnen von den Zellen zum Jumper sind 2 mm breit. Für 35 µm Kupfer
 gerechnet haben sie höchstens 70 mOhm, das sind etwa 0,2 V bei 3 A. Die
 Balancer-Leitungen haben eigene Bahnen, die an den Kontakten der Zellhalter
 beginnen. Dieser Spannungsabfall geht deshalb nicht in die Messung der einzelnen
-Zellen ein: Der gerechnete Fehler beträgt höchstens 7 mV bei 3 A.
+Zellen ein: Der gerechnete Fehler beträgt höchstens 12 mV bei 3 A.
 
 Die Balancer-Leitungen sind 1 mm breit und für 2 A ausgelegt, den größten
 Balancerstrom des iCharger X12. Power-Leitungen wechseln die Lage über fünf
@@ -140,7 +140,7 @@ Dukos, Balancer-Leitungen über drei.
 
 ## Unterschale
 
-`<platine>-shell.stl` ist druckfertig und braucht keine Stützen. Sie nimmt sechs
+`<platine>-shell.stl` ist druckfertig und braucht keine Stützen. Sie nimmt neun
 M3-Einschmelzmuttern (5,7 mm lang, 4,6 mm Außendurchmesser) und Schrauben M3 x 6
 auf. Die Schalen brauchen eine Druckfläche von 173 x 190 mm (18650),
 147 x 161 mm (AA) und 127 x 160 mm (AAA).

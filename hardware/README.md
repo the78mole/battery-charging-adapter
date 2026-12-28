@@ -123,7 +123,7 @@ The tracks from the cells to the jumper are 2 mm wide. Calculated for 35 um
 copper, they have at most 70 mOhm, which is about 0.2 V at 3 A. The balance lines
 have their own tracks, which start at the contacts of the cell holders. This drop
 therefore does not reach the measurement of the single cells: the calculated
-error is at most 7 mV at 3 A.
+error is at most 12 mV at 3 A.
 
 The balance lines are 1 mm wide and laid out for 2 A, the maximum balance current
 of the iCharger X12. Power tracks change the layer through five vias, balance
@@ -131,7 +131,7 @@ lines through three.
 
 ## Bottom shell
 
-`<board>-shell.stl` is ready to print and needs no support material. It takes six M3
+`<board>-shell.stl` is ready to print and needs no support material. It takes nine M3
 heat-set inserts (5.7 mm long, 4.6 mm outer diameter) and M3 x 6 screws. The
 shells need a print area of 173 x 190 mm (18650), 147 x 161 mm (AA) and
 127 x 160 mm (AAA).

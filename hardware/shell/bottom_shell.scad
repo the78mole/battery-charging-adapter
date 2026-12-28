@@ -28,7 +28,8 @@ module plate(size, extra, h) {
 // size:     [width, height] of the board
 // holes:    screw holes of the board, each gets an insert
 // blocks:   [x1, y1, x2, y2] of the solid blocks that carry the inserts. A block
-//           that starts at a corner of the board joins the rim there.
+//           that touches an edge of the board joins the rim there. The corner next
+//           to the XT60 has a block without an insert.
 // supports: [x1, y1, x2, y2] of the solid supports without a thread
 // openings: [y, width] of the connectors on the right edge
 module block(b, h) {
