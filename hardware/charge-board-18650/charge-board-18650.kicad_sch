@@ -4396,7 +4396,7 @@
 		)
 		(uuid "da8125a9-8552-5941-ae1a-3cdf47a28dde")
 	)
-	(text "Below cells 9 and 10"
+	(text "Below cells 3 and 4"
 		(exclude_from_sim no)
 		(at 238.76 219.71 0)
 		(effects
@@ -4495,7 +4495,7 @@
 		)
 		(uuid "c728662c-c656-50a2-a130-e3301fc3f25d")
 	)
-	(text "Below cells 7 and 8"
+	(text "Below cells 1 and 2"
 		(exclude_from_sim no)
 		(at 238.76 262.89 0)
 		(effects
@@ -4539,7 +4539,7 @@
 		)
 		(uuid "fb80c80b-2682-579b-bd39-f3f3ef925d66")
 	)
-	(text "Below cells 1 and 2"
+	(text "Below cells 7 and 8"
 		(exclude_from_sim no)
 		(at 238.76 133.35 0)
 		(effects
@@ -4572,7 +4572,7 @@
 		)
 		(uuid "3c255f8a-483d-5bb1-8dfe-0c01a2d8ac18")
 	)
-	(text "Below cells 5 and 6"
+	(text "Below cells 11 and 12"
 		(exclude_from_sim no)
 		(at 238.76 46.99 0)
 		(effects
@@ -4583,7 +4583,7 @@
 		)
 		(uuid "356d2664-1449-58c8-8fd3-6e5205fb26f8")
 	)
-	(text "Below cells 11 and 12"
+	(text "Below cells 5 and 6"
 		(exclude_from_sim no)
 		(at 238.76 176.53 0)
 		(effects
@@ -4748,7 +4748,7 @@
 		)
 		(uuid "7e29e7e2-7a5f-55c0-a314-d67417885000")
 	)
-	(text "Below cells 3 and 4"
+	(text "Below cells 9 and 10"
 		(exclude_from_sim no)
 		(at 238.76 90.17 0)
 		(effects
@@ -4814,7 +4814,7 @@
 		)
 		(uuid "730f4081-912f-5fc4-98f2-212826e2d997")
 	)
-	(text "1-2: 12 cells, 23-24: 1 cell"
+	(text "1-2: 1 cell, 23-24: 12 cells"
 		(exclude_from_sim no)
 		(at 111.76 181.61 0)
 		(effects
@@ -8900,7 +8900,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 53.34 0)
+		(at 50.8 175.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8909,8 +8909,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f0151b4-db13-5a4d-b06c-d2b0078bccd1")
-		(property "Reference" "BT6"
-			(at 54.61 52.07 0)
+		(property "Reference" "BT3"
+			(at 54.61 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8921,7 +8921,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 54.61 0)
+			(at 54.61 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8932,7 +8932,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 53.34 0)
+			(at 50.8 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8943,7 +8943,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 53.34 0)
+			(at 50.8 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8954,7 +8954,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 53.34 0)
+			(at 50.8 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8965,7 +8965,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 53.34 0)
+			(at 50.8 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8990,7 +8990,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT6")
+					(reference "BT3")
 					(unit 1)
 				)
 			)
@@ -9164,7 +9164,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b4057e7-66cd-5039-b355-843177a74670")
-		(property "Reference" "U6"
+		(property "Reference" "U3"
 			(at 275.59 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9245,7 +9245,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U6")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -9262,7 +9262,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1d24d30-3f1a-567a-9547-c4ff98410786")
-		(property "Reference" "C2"
+		(property "Reference" "C5"
 			(at 247.65 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9326,7 +9326,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "C2")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -9422,7 +9422,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a446e98-2a75-5ec6-b321-98a740d4ff03")
-		(property "Reference" "C1"
+		(property "Reference" "C4"
 			(at 247.65 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9486,7 +9486,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "C1")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -9587,7 +9587,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 276.86 0)
+		(at 50.8 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9596,8 +9596,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e7724c5-46de-5d97-8e60-aa10bea916a6")
-		(property "Reference" "BT1"
-			(at 54.61 275.59 0)
+		(property "Reference" "BT4"
+			(at 54.61 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9608,7 +9608,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 278.13 0)
+			(at 54.61 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9619,7 +9619,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 276.86 0)
+			(at 50.8 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9630,7 +9630,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 276.86 0)
+			(at 50.8 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9641,7 +9641,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 276.86 0)
+			(at 50.8 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9652,7 +9652,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 276.86 0)
+			(at 50.8 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9677,7 +9677,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT1")
+					(reference "BT4")
 					(unit 1)
 				)
 			)
@@ -10231,7 +10231,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5840c5d7-446e-5411-9265-a15799c4877d")
-		(property "Reference" "U3"
+		(property "Reference" "U6"
 			(at 275.59 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10312,7 +10312,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U3")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -11536,7 +11536,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 154.94 0)
+		(at 50.8 276.86 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11545,8 +11545,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f0c616e-cce2-510b-8634-f8cdbd5ed3e5")
-		(property "Reference" "BT4"
-			(at 54.61 153.67 0)
+		(property "Reference" "BT1"
+			(at 54.61 275.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11557,7 +11557,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 156.21 0)
+			(at 54.61 278.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11568,7 +11568,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 154.94 0)
+			(at 50.8 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11579,7 +11579,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 154.94 0)
+			(at 50.8 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11590,7 +11590,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 154.94 0)
+			(at 50.8 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11601,7 +11601,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 154.94 0)
+			(at 50.8 276.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11626,7 +11626,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT4")
+					(reference "BT1")
 					(unit 2)
 				)
 			)
@@ -12752,7 +12752,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 236.22 0)
+		(at 50.8 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12761,8 +12761,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93dfb20c-4633-5b0b-94e6-b3271bfe6139")
-		(property "Reference" "BT2"
-			(at 54.61 234.95 0)
+		(property "Reference" "BT5"
+			(at 54.61 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12773,7 +12773,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 237.49 0)
+			(at 54.61 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12784,7 +12784,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 236.22 0)
+			(at 50.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12795,7 +12795,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 236.22 0)
+			(at 50.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12806,7 +12806,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 236.22 0)
+			(at 50.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12817,7 +12817,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 236.22 0)
+			(at 50.8 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12842,7 +12842,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT2")
+					(reference "BT5")
 					(unit 1)
 				)
 			)
@@ -12850,7 +12850,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 175.26 0)
+		(at 50.8 53.34 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12859,8 +12859,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e629312-a742-5825-a0aa-f4b1eb1a01fb")
-		(property "Reference" "BT3"
-			(at 54.61 173.99 0)
+		(property "Reference" "BT6"
+			(at 54.61 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12871,7 +12871,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 176.53 0)
+			(at 54.61 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12882,7 +12882,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 175.26 0)
+			(at 50.8 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12893,7 +12893,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 175.26 0)
+			(at 50.8 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12904,7 +12904,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 175.26 0)
+			(at 50.8 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12915,7 +12915,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 175.26 0)
+			(at 50.8 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12940,7 +12940,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT3")
+					(reference "BT6")
 					(unit 2)
 				)
 			)
@@ -13037,7 +13037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7557d8c6-c6f8-5e0c-aa96-832ad879af82")
-		(property "Reference" "C3"
+		(property "Reference" "C6"
 			(at 247.65 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13101,7 +13101,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "C3")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -13324,7 +13324,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0263182f-fe2c-57aa-93e3-c50f413b21f9")
-		(property "Reference" "U5"
+		(property "Reference" "U2"
 			(at 275.59 226.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13405,7 +13405,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U5")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -13422,7 +13422,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59e42c4a-f08f-559e-8e25-e201c3ecb64c")
-		(property "Reference" "U4"
+		(property "Reference" "U1"
 			(at 275.59 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13503,7 +13503,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U4")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -13950,7 +13950,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 215.9 0)
+		(at 50.8 93.98 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13959,8 +13959,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4f0be9e-36f5-58a5-b711-744302950842")
-		(property "Reference" "BT2"
-			(at 54.61 214.63 0)
+		(property "Reference" "BT5"
+			(at 54.61 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13971,7 +13971,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 217.17 0)
+			(at 54.61 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13982,7 +13982,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 215.9 0)
+			(at 50.8 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13993,7 +13993,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 215.9 0)
+			(at 50.8 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14004,7 +14004,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 215.9 0)
+			(at 50.8 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14015,7 +14015,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 215.9 0)
+			(at 50.8 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14040,7 +14040,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT2")
+					(reference "BT5")
 					(unit 2)
 				)
 			)
@@ -14797,7 +14797,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d5e61b45-e3d6-504c-9dbb-1b6d100e7cc5")
-		(property "Reference" "U2"
+		(property "Reference" "U5"
 			(at 275.59 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14878,7 +14878,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U2")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -14967,7 +14967,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x12_Odd_Even")
-		(at 127 153.67 0)
+		(at 127 156.21 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15198,7 +15199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd0e2b2a-47a8-5ff1-adbc-3c5694b8478b")
-		(property "Reference" "C5"
+		(property "Reference" "C2"
 			(at 247.65 237.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15262,7 +15263,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "C5")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -15485,7 +15486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "368a8f0a-1908-50b4-9d75-16aef7afaec8")
-		(property "Reference" "C6"
+		(property "Reference" "C3"
 			(at 247.65 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15549,7 +15550,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "C6")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -15636,7 +15637,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 114.3 0)
+		(at 50.8 236.22 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15645,8 +15646,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "944ba911-70eb-58fd-9f59-24c4affd3139")
-		(property "Reference" "BT5"
-			(at 54.61 113.03 0)
+		(property "Reference" "BT2"
+			(at 54.61 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15657,7 +15658,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 115.57 0)
+			(at 54.61 237.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15668,7 +15669,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 114.3 0)
+			(at 50.8 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15679,7 +15680,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 114.3 0)
+			(at 50.8 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15690,7 +15691,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 114.3 0)
+			(at 50.8 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15701,7 +15702,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 114.3 0)
+			(at 50.8 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15726,7 +15727,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT5")
+					(reference "BT2")
 					(unit 2)
 				)
 			)
@@ -15824,7 +15825,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56545a98-54b4-53e9-8b08-899b749baaaf")
-		(property "Reference" "U1"
+		(property "Reference" "U4"
 			(at 275.59 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15905,7 +15906,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U1")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -16160,7 +16161,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51b11ebc-a3fa-50a6-9ef6-a2b3eb52f1f9")
-		(property "Reference" "C4"
+		(property "Reference" "C1"
 			(at 247.65 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16224,7 +16225,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "C4")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -16390,7 +16391,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 195.58 0)
+		(at 50.8 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16399,8 +16400,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62557e01-f2d2-5cf1-bc24-542f2a66ea16")
-		(property "Reference" "BT3"
-			(at 54.61 194.31 0)
+		(property "Reference" "BT6"
+			(at 54.61 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16411,7 +16412,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 196.85 0)
+			(at 54.61 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16422,7 +16423,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 195.58 0)
+			(at 50.8 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16433,7 +16434,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 195.58 0)
+			(at 50.8 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16444,7 +16445,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 195.58 0)
+			(at 50.8 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16455,7 +16456,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 195.58 0)
+			(at 50.8 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16480,7 +16481,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT3")
+					(reference "BT6")
 					(unit 1)
 				)
 			)
@@ -16895,7 +16896,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 73.66 0)
+		(at 50.8 195.58 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16904,8 +16905,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b29f5376-de87-5ef7-8d83-5f195537346a")
-		(property "Reference" "BT6"
-			(at 54.61 72.39 0)
+		(property "Reference" "BT3"
+			(at 54.61 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16916,7 +16917,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 74.93 0)
+			(at 54.61 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16927,7 +16928,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 73.66 0)
+			(at 50.8 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16938,7 +16939,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 73.66 0)
+			(at 50.8 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16949,7 +16950,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 73.66 0)
+			(at 50.8 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16960,7 +16961,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 73.66 0)
+			(at 50.8 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16985,7 +16986,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT6")
+					(reference "BT3")
 					(unit 2)
 				)
 			)
@@ -16993,7 +16994,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 93.98 0)
+		(at 50.8 215.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17002,8 +17003,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b0b124d-41d5-56db-b9ea-53c91d3796ae")
-		(property "Reference" "BT5"
-			(at 54.61 92.71 0)
+		(property "Reference" "BT2"
+			(at 54.61 214.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17014,7 +17015,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 95.25 0)
+			(at 54.61 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17025,7 +17026,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 93.98 0)
+			(at 50.8 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17036,7 +17037,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 93.98 0)
+			(at 50.8 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17047,7 +17048,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 93.98 0)
+			(at 50.8 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17058,7 +17059,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 93.98 0)
+			(at 50.8 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17083,7 +17084,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT5")
+					(reference "BT2")
 					(unit 1)
 				)
 			)
@@ -17557,7 +17558,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 256.54 0)
+		(at 50.8 134.62 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17566,8 +17567,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35398855-408d-5a1f-bee2-7919608d04a5")
-		(property "Reference" "BT1"
-			(at 54.61 255.27 0)
+		(property "Reference" "BT4"
+			(at 54.61 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17578,7 +17579,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 257.81 0)
+			(at 54.61 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17589,7 +17590,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 256.54 0)
+			(at 50.8 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17600,7 +17601,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 256.54 0)
+			(at 50.8 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17611,7 +17612,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 256.54 0)
+			(at 50.8 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17622,7 +17623,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 256.54 0)
+			(at 50.8 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17647,7 +17648,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT1")
+					(reference "BT4")
 					(unit 2)
 				)
 			)
@@ -17732,7 +17733,7 @@
 	)
 	(symbol
 		(lib_id "charge-board-18650:BatteryHolder_Dual")
-		(at 50.8 134.62 0)
+		(at 50.8 256.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17741,8 +17742,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc3c515b-b35f-5c25-9272-d16e5b0e4790")
-		(property "Reference" "BT4"
-			(at 54.61 133.35 0)
+		(property "Reference" "BT1"
+			(at 54.61 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17753,7 +17754,7 @@
 			)
 		)
 		(property "Value" "Keystone 1048"
-			(at 54.61 135.89 0)
+			(at 54.61 257.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17764,7 +17765,7 @@
 			)
 		)
 		(property "Footprint" "charge-board-18650:BatteryHolder_Keystone_1048_2x18650"
-			(at 50.8 134.62 0)
+			(at 50.8 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17775,7 +17776,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 50.8 134.62 0)
+			(at 50.8 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17786,7 +17787,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 134.62 0)
+			(at 50.8 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17797,7 +17798,7 @@
 			)
 		)
 		(property "MPN" "1048"
-			(at 50.8 134.62 0)
+			(at 50.8 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17822,7 +17823,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/24fcd59f-f2a9-561d-ba28-bfcb9a0c03e2"
-					(reference "BT4")
+					(reference "BT1")
 					(unit 1)
 				)
 			)
@@ -17918,7 +17919,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "de87b6bc-d9c0-5781-a1f8-e886ff085dcc")
-		(property "Reference" "U11"
+		(property "Reference" "U14"
 			(at 295.91 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18002,7 +18003,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U11")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -18199,7 +18200,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "54c8f5ab-4747-5c26-bfcd-6f6e05aa026b")
-		(property "Reference" "U10"
+		(property "Reference" "U13"
 			(at 295.91 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18283,7 +18284,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U10")
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -18480,7 +18481,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "2619011b-9e2c-5352-b1b8-84ec680678be")
-		(property "Reference" "U9"
+		(property "Reference" "U12"
 			(at 295.91 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18564,7 +18565,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U9")
+					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -18761,7 +18762,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "0c1d6aba-4cfe-5316-9854-2754c94a3df5")
-		(property "Reference" "U14"
+		(property "Reference" "U11"
 			(at 295.91 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18845,7 +18846,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U14")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -19042,7 +19043,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "50c17764-796a-562a-bd9c-729061b47ab8")
-		(property "Reference" "U13"
+		(property "Reference" "U10"
 			(at 295.91 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19126,7 +19127,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U13")
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -19323,7 +19324,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "7c985c27-32d3-581f-94bd-5e79391e26f7")
-		(property "Reference" "U12"
+		(property "Reference" "U9"
 			(at 295.91 290.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19407,7 +19408,7 @@
 		(instances
 			(project "charge-board-18650"
 				(path "/c67ce61e-0db8-50dd-8237-cf1c3b594b54"
-					(reference "U12")
+					(reference "U9")
 					(unit 1)
 				)
 			)
