@@ -79,7 +79,7 @@ vorsichtig wählen. Jeder Sensor kann um 3 Grad abweichen (bei 25 °C).
 | `D1` bis `D4` | BAV70 | je zwei Dioden, gemeinsame Kathode an `TMAX`; bei `D1` und `D2` ist nur eine genutzt |
 | `R7` | 10 k | zieht `TMAX` nach unten |
 | `U8` A, `R9`, `R14`, `C16` | 100 k 0,1 %, 1 n | Ausgangsstufe, ein Puffer, solange `R10` bis `R13` leer sind |
-| `R8` | 100 R | entkoppelt den Ausgang vom Kabel |
+| `R8`, `C18` | 100 R, 100 n | halten HF-Störungen auf dem Kabel von `U8` A fern. Für `C18` keinen kleineren Wert nehmen: Mit 1 n bis 10 n kann die Ausgangsstufe schwingen |
 | `R10` bis `R13` | nicht bestückt | verschieben den Ausgang nach oben oder unten, siehe unten |
 | `U15`, `R15` bis `R17`, `U8` D | TLV431AFTA, 2,2 k, 14,7 k, 10 k | Referenz mit 0,5 V und ihr Puffer, nur mit `R10` oder `R12` nötig |
 | `R1` bis `R6`, `C7` bis `C12` | 10 k, 100 n | Filter an jedem Eingang, 160 Hz |

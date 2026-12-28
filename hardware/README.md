@@ -74,7 +74,7 @@ Each sensor may be off by 3 degrees (at 25 degrees Celsius).
 | `D1` to `D4` | BAV70 | two diodes each, common cathode at `TMAX`; `D1` and `D2` use one of them |
 | `R7` | 10 k | pulls `TMAX` down |
 | `U8` A, `R9`, `R14`, `C16` | 100 k 0.1 %, 1 n | output stage, a buffer as long as `R10` to `R13` are empty |
-| `R8` | 100 R | separates the output from the cable |
+| `R8`, `C18` | 100 R, 100 n | keep radio-frequency noise on the cable away from `U8` A. Do not use a smaller value for `C18`: with 1 n to 10 n the output stage may ring |
 | `R10` to `R13` | not fitted | move the output up or down, see below |
 | `U15`, `R15` to `R17`, `U8` D | TLV431AFTA, 2.2 k, 14.7 k, 10 k | reference of 0.5 V with its buffer, only needed with `R10` or `R12` |
 | `R1` to `R6`, `C7` to `C12` | 10 k, 100 n | filter at each input, 160 Hz |
