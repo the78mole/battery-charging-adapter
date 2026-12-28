@@ -57,7 +57,8 @@ A TMP35 sits below every two cells. The iCharger has one input, so a
 maximum selector passes on the highest of the six voltages: the charger always
 sees the warmest place, 10 mV per degree as with an LM35. The circuit works from 2.7 V to
 5.5 V, measures from 10 to 125 degrees Celsius and takes its supply from the
-charger.
+charger. The MCP9700 fits instead of the TMP35, see
+[Sensor options](#sensor-options).
 
 The sensors measure through the board. The reading therefore follows the cell
 with a delay and stays below its real temperature, so choose a cautious cut-off.
@@ -72,8 +73,10 @@ Each sensor may be off by 3 degrees (at 25 degrees Celsius).
 | `U7`, `U8` B and C | MCP6004-I/SL | six followers, each with its diode inside the feedback loop |
 | `D1` to `D4` | BAV70 | two diodes each, common cathode at `TMAX`; `D1` and `D2` use one of them |
 | `R7` | 10 k | pulls `TMAX` down |
-| `U8` A, `R8` | 100 R | output buffer, the resistor separates it from the cable |
-| `U8` D | - | not used, follows the buffer |
+| `U8` A, `R9`, `R14`, `C16` | 100 k 0.1 %, 1 n | output stage, a buffer as long as `R10` to `R13` are empty |
+| `R8` | 100 R | separates the output from the cable |
+| `R10` to `R13` | not fitted | move the output up or down, see below |
+| `U15`, `R15` to `R17`, `U8` D | TLV431AFTA, 2.2 k, 14.7 k, 10 k | reference of 0.5 V with its buffer, only needed with `R10` or `R12` |
 | `R1` to `R6`, `C7` to `C12` | 10 k, 100 n | filter at each input, 160 Hz |
 | `C1` to `C6`, `C13`, `C14`, `C15` | 100 n, 1 u at `C15` | supply of the sensors, op amps and connector |
 
@@ -85,9 +88,42 @@ For changes to the circuit:
 
 - **No capacitor at `TMAX`.** It sits inside all feedback loops and can make them
   oscillate, above all while two sensors are equally warm. Filter at the inputs.
-- Keep `TMAX` short, and take the feedback of the buffer before `R8`.
+- Keep `TMAX` short, and take the feedback of the output stage before `R8`.
 - With equal temperatures, two op amps share the current through `R7`. The
   output stays at the higher voltage, there is no switch that could chatter.
+
+### Sensor options
+
+The board has places for two types of sensors. Fit only one of them:
+
+| Sensor | Voltage | `R10` | `R11` | `R12` | `R13` |
+| --- | --- | --- | --- | --- | --- |
+| `U1` to `U6`: TMP35 (default) | 10 mV per degree | empty | empty | empty | empty |
+| `U9` to `U14`: MCP9700A (SC-70) | 500 mV + 10 mV per degree | empty | 100 k | 100 k | empty |
+
+The MCP9700 gives 500 mV at 0 degrees Celsius. `R11` and `R12` subtract this
+offset, so the charger again sees 10 mV per degree. Below 0 degrees Celsius the
+output stays at 0 V.
+
+The same stage can shift the reading, for example to correct a constant error:
+
+- **Down:** fit `R11` and `R12`.
+- **Up:** fit `R10` and `R13`.
+
+Both resistors of a pair have the same value R (0.1 %). The shift is
+50 degrees x 100 k / R, for example 5 degrees with 1 M. Never fit both pairs.
+
+With `R10` to `R13` the offset voltage of `U8` A counts twice, and the reference
+adds its own error. In the worst case this is about 2.5 degrees in addition to
+the error of the sensor.
+
+## Current path
+
+The tracks from the cells to the jumper are 2 mm wide, and 1.5 mm next to the
+jumper. Calculated for 35 um copper, they have at most 60 mOhm, which is less
+than 0.2 V at 3 A. The charger measures the single cells over the balance lines,
+but these leave the same tracks at the jumper: with a current flowing, the
+selected position reads up to 0.2 V away from the cell.
 
 ## Bottom shell
 

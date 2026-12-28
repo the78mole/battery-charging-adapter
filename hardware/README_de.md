@@ -62,7 +62,8 @@ Unter je zwei Zellen sitzt ein TMP35. Der iCharger hat nur einen Eingang, deshal
 gibt ein Maximum-Selektor die höchste der sechs Spannungen weiter: Das Ladegerät
 sieht immer die wärmste Stelle, mit 10 mV pro Grad wie bei einem LM35. Die
 Schaltung arbeitet mit 2,7 V bis 5,5 V, misst von 10 bis 125 °C und wird vom
-Ladegerät versorgt.
+Ladegerät versorgt. Statt des TMP35 passt auch der MCP9700, siehe
+[Sensorvarianten](#sensorvarianten).
 
 Die Sensoren messen durch die Platine. Der Wert folgt der Zelle also verzögert
 und bleibt unter ihrer wirklichen Temperatur, die Abschaltgrenze deshalb
@@ -77,8 +78,10 @@ vorsichtig wählen. Jeder Sensor kann um 3 Grad abweichen (bei 25 °C).
 | `U7`, `U8` B und C | MCP6004-I/SL | sechs Spannungsfolger, jeder mit seiner Diode in der Gegenkopplung |
 | `D1` bis `D4` | BAV70 | je zwei Dioden, gemeinsame Kathode an `TMAX`; bei `D1` und `D2` ist nur eine genutzt |
 | `R7` | 10 k | zieht `TMAX` nach unten |
-| `U8` A, `R8` | 100 R | Ausgangspuffer, der Widerstand entkoppelt das Kabel |
-| `U8` D | - | ungenutzt, folgt dem Puffer |
+| `U8` A, `R9`, `R14`, `C16` | 100 k 0,1 %, 1 n | Ausgangsstufe, ein Puffer, solange `R10` bis `R13` leer sind |
+| `R8` | 100 R | entkoppelt den Ausgang vom Kabel |
+| `R10` bis `R13` | nicht bestückt | verschieben den Ausgang nach oben oder unten, siehe unten |
+| `U15`, `R15` bis `R17`, `U8` D | TLV431AFTA, 2,2 k, 14,7 k, 10 k | Referenz mit 0,5 V und ihr Puffer, nur mit `R10` oder `R12` nötig |
 | `R1` bis `R6`, `C7` bis `C12` | 10 k, 100 n | Filter an jedem Eingang, 160 Hz |
 | `C1` bis `C6`, `C13`, `C14`, `C15` | 100 n, `C15` 1 u | Versorgung der Sensoren, der OpAmps und des Steckers |
 
@@ -91,10 +94,45 @@ Für Änderungen an der Schaltung:
 - **Kein Kondensator an `TMAX`.** Er liegt in allen Gegenkopplungen und kann sie
   zum Schwingen bringen, vor allem bei zwei gleich warmen Sensoren. Gefiltert
   wird an den Eingängen.
-- `TMAX` kurz halten und die Gegenkopplung des Puffers vor `R8` abgreifen.
+- `TMAX` kurz halten und die Gegenkopplung der Ausgangsstufe vor `R8` abgreifen.
 - Bei gleichen Temperaturen teilen sich zwei OpAmps den Strom durch `R7`. Der
   Ausgang bleibt auf der höheren Spannung, es gibt keinen Schalter, der flattern
   könnte.
+
+### Sensorvarianten
+
+Die Platine hat Plätze für zwei Sensortypen. Nur einen davon bestücken:
+
+| Sensor | Spannung | `R10` | `R11` | `R12` | `R13` |
+| --- | --- | --- | --- | --- | --- |
+| `U1` bis `U6`: TMP35 (Standard) | 10 mV pro Grad | leer | leer | leer | leer |
+| `U9` bis `U14`: MCP9700A (SC-70) | 500 mV + 10 mV pro Grad | leer | 100 k | 100 k | leer |
+
+Der MCP9700 liefert 500 mV bei 0 °C. `R11` und `R12` ziehen diesen Versatz ab,
+das Ladegerät sieht also wieder 10 mV pro Grad. Unter 0 °C bleibt der Ausgang
+bei 0 V.
+
+Dieselbe Stufe kann den Messwert verschieben, zum Beispiel um einen konstanten
+Fehler auszugleichen:
+
+- **Nach unten:** `R11` und `R12` bestücken.
+- **Nach oben:** `R10` und `R13` bestücken.
+
+Beide Widerstände eines Paars haben denselben Wert R (0,1 %). Die Verschiebung
+beträgt 50 Grad x 100 k / R, zum Beispiel 5 Grad mit 1 M. Nie beide Paare
+bestücken.
+
+Mit `R10` bis `R13` zählt die Offsetspannung von `U8` A doppelt, und die Referenz
+bringt ihren eigenen Fehler mit. Im ungünstigsten Fall sind das etwa 2,5 Grad
+zusätzlich zum Fehler des Sensors.
+
+## Strompfad
+
+Die Leiterbahnen von den Zellen zum Jumper sind 2 mm breit, direkt am Jumper
+1,5 mm. Für 35 µm Kupfer gerechnet haben sie höchstens 60 mOhm, das sind unter
+0,2 V bei 3 A. Das Ladegerät misst die einzelnen Zellen über die
+Balancer-Leitungen, diese zweigen aber erst am Jumper von denselben Bahnen ab:
+Fließt Strom, weicht die gewählte Position um bis zu 0,2 V von der Zelle ab.
 
 ## Unterschale
 
