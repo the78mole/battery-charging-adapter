@@ -119,11 +119,11 @@ the error of the sensor.
 
 ## Current path
 
-The tracks from the cells to the jumper are 2 mm wide, and 1.5 mm next to the
-jumper. Calculated for 35 um copper, they have at most 60 mOhm, which is less
-than 0.2 V at 3 A. The charger measures the single cells over the balance lines,
-but these leave the same tracks at the jumper: with a current flowing, the
-selected position reads up to 0.2 V away from the cell.
+The tracks from the cells to the jumper are 2 mm wide. Calculated for 35 um
+copper, they have at most 70 mOhm, which is about 0.2 V at 3 A. The balance lines
+have their own tracks, which start at the contacts of the cell holders. This drop
+therefore does not reach the measurement of the single cells: the calculated
+error is at most 7 mV at 3 A.
 
 ## Bottom shell
 

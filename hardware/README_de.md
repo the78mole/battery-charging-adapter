@@ -128,11 +128,11 @@ zusätzlich zum Fehler des Sensors.
 
 ## Strompfad
 
-Die Leiterbahnen von den Zellen zum Jumper sind 2 mm breit, direkt am Jumper
-1,5 mm. Für 35 µm Kupfer gerechnet haben sie höchstens 60 mOhm, das sind unter
-0,2 V bei 3 A. Das Ladegerät misst die einzelnen Zellen über die
-Balancer-Leitungen, diese zweigen aber erst am Jumper von denselben Bahnen ab:
-Fließt Strom, weicht die gewählte Position um bis zu 0,2 V von der Zelle ab.
+Die Leiterbahnen von den Zellen zum Jumper sind 2 mm breit. Für 35 µm Kupfer
+gerechnet haben sie höchstens 70 mOhm, das sind etwa 0,2 V bei 3 A. Die
+Balancer-Leitungen haben eigene Bahnen, die an den Kontakten der Zellhalter
+beginnen. Dieser Spannungsabfall geht deshalb nicht in die Messung der einzelnen
+Zellen ein: Der gerechnete Fehler beträgt höchstens 7 mV bei 3 A.
 
 ## Unterschale
 
