@@ -23,8 +23,14 @@ Grenze des Jumpers.
 3. Balancer-Stecker (`J2`) anschließen, danach den XT60-Stecker (`J1`).
 
 - **Immer nur ein Jumper.** Ein zweiter Jumper oder einer längs auf der linken
-  Reihe schließt Zellen kurz. Die Platinen haben keine Sicherungen, weil diese
-  die Messung verfälschen würden. Den Jumper nur bei leeren Haltern umstecken.
+  Reihe schließt Zellen kurz. Der Strompfad über `JP1` und `J1` hat keine
+  Sicherung. Den Jumper nur bei leeren Haltern umstecken.
+- **Sicherungen in den Balancer-Leitungen:** `F1` bis `F12` sind Plätze der
+  Bauform 0805 für PTC-Sicherungen mit 2,6 A Haltestrom, zum Beispiel
+  Littelfuse 0805L260SL. Verfälschen sie die Zellenspannungen, stattdessen
+  0-Ohm-Widerstände bestücken. Die PTC-Sicherungen sind für 6 V ausgelegt: Sie
+  decken einen Kurzschluss benachbarter Leitungen ab, nicht einen über mehrere
+  Zellen.
 - **NiMH und NiCd: Balancer-Stecker nicht anschließen.** Der iCharger balanciert
   sie nicht und meldet Fehler 29xx, wenn am Balancer-Anschluss Spannung
   anliegt. Er sieht dann nur die Spannung der ganzen Reihe, deshalb gleiche
@@ -68,10 +74,10 @@ vorsichtig wählen. Jeder Sensor kann um 3 Grad abweichen (bei 25 °C).
 
 | Bauteil | Wert | Aufgabe |
 | --- | --- | --- |
-| `U7`, `U8` A und B | MCP6004-I/SL | sechs Spannungsfolger, jeder mit seiner Diode in der Gegenkopplung |
-| `D1` bis `D3` | BAV70 | je zwei Dioden, gemeinsame Kathode an `TMAX` |
+| `U7`, `U8` B und C | MCP6004-I/SL | sechs Spannungsfolger, jeder mit seiner Diode in der Gegenkopplung |
+| `D1` bis `D4` | BAV70 | je zwei Dioden, gemeinsame Kathode an `TMAX`; bei `D1` und `D2` ist nur eine genutzt |
 | `R7` | 10 k | zieht `TMAX` nach unten |
-| `U8` C, `R8` | 100 R | Ausgangspuffer, der Widerstand entkoppelt das Kabel |
+| `U8` A, `R8` | 100 R | Ausgangspuffer, der Widerstand entkoppelt das Kabel |
 | `U8` D | - | ungenutzt, folgt dem Puffer |
 | `R1` bis `R6`, `C7` bis `C12` | 10 k, 100 n | Filter an jedem Eingang, 160 Hz |
 | `C1` bis `C6`, `C13`, `C14`, `C15` | 100 n, `C15` 1 u | Versorgung der Sensoren, der OpAmps und des Steckers |

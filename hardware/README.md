@@ -23,8 +23,13 @@ the limit of the jumper.
 3. Connect the balance plug (`J2`), then the XT60 plug (`J1`).
 
 - **Only one jumper at a time.** A second jumper, or one placed along the left
-  row, shorts cells. The boards have no fuses, because these would distort the
-  measurement. Change the jumper only while the holders are empty.
+  row, shorts cells. The current path over `JP1` and `J1` has no fuse. Change the
+  jumper only while the holders are empty.
+- **Fuses in the balance lines:** `F1` to `F12` are places in size 0805 for PTC
+  fuses with 2.6 A hold current, for example Littelfuse 0805L260SL. Fit 0 ohm
+  resistors instead if the fuses distort the cell voltages. The PTC fuses are
+  rated for 6 V: they cover a short between neighbouring lines, not one across
+  several cells.
 - **NiMH and NiCd: leave the balance plug off.** The iCharger does not balance
   them and reports error 29xx when it finds voltage at the balance port. It
   then only sees the voltage of the whole row, so use cells of the same type
@@ -64,10 +69,10 @@ Each sensor may be off by 3 degrees (at 25 degrees Celsius).
 
 | Part | Value | Task |
 | --- | --- | --- |
-| `U7`, `U8` A and B | MCP6004-I/SL | six followers, each with its diode inside the feedback loop |
-| `D1` to `D3` | BAV70 | two diodes each, common cathode at `TMAX` |
+| `U7`, `U8` B and C | MCP6004-I/SL | six followers, each with its diode inside the feedback loop |
+| `D1` to `D4` | BAV70 | two diodes each, common cathode at `TMAX`; `D1` and `D2` use one of them |
 | `R7` | 10 k | pulls `TMAX` down |
-| `U8` C, `R8` | 100 R | output buffer, the resistor separates it from the cable |
+| `U8` A, `R8` | 100 R | output buffer, the resistor separates it from the cable |
 | `U8` D | - | not used, follows the buffer |
 | `R1` to `R6`, `C7` to `C12` | 10 k, 100 n | filter at each input, 160 Hz |
 | `C1` to `C6`, `C13`, `C14`, `C15` | 100 n, 1 u at `C15` | supply of the sensors, op amps and connector |
