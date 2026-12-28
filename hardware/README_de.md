@@ -138,6 +138,9 @@ Die Balancer-Leitungen sind 1 mm breit und für 2 A ausgelegt, den größten
 Balancerstrom des iCharger X12. Power-Leitungen wechseln die Lage über fünf
 Dukos, Balancer-Leitungen über drei.
 
+Einzelheiten mit Bildern, auch zur EMV: [18650](charge-board-18650/ANALYSIS_de.md),
+[AA](charge-board-aa/ANALYSIS_de.md), [AAA](charge-board-aaa/ANALYSIS_de.md).
+
 ## Unterschale
 
 `<platine>-shell.stl` ist druckfertig und braucht keine Stützen. Sie nimmt neun

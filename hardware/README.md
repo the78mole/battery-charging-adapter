@@ -129,6 +129,9 @@ The balance lines are 1 mm wide and laid out for 2 A, the maximum balance curren
 of the iCharger X12. Power tracks change the layer through five vias, balance
 lines through three.
 
+Details with pictures, also for EMC: [18650](charge-board-18650/ANALYSIS.md),
+[AA](charge-board-aa/ANALYSIS.md), [AAA](charge-board-aaa/ANALYSIS.md).
+
 ## Bottom shell
 
 `<board>-shell.stl` is ready to print and needs no support material. It takes nine M3
