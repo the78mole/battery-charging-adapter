@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "18650 charge board, 12 cells in series")
-		(date "2026-12-27")
-		(rev "1")
+		(date "2026-12-29")
+		(rev "v0.2.0")
 		(company "the78mole/battery-charging-adapter")
 	)
 	(layers
@@ -20668,7 +20668,7 @@
 			)
 		)
 	)
-	(gr_text "rev ${REVISION}  ${ISSUE_DATE}"
+	(gr_text "${REVISION}  ${ISSUE_DATE}"
 		(at 172.95 110.3 0)
 		(layer "F.SilkS")
 		(uuid "48d8b156-f0e3-5faf-af40-f5e7571c1a63")

@@ -79,6 +79,27 @@ def test_printed_parts_are_in_the_archive(repo: Path) -> None:
         assert archive.read("aa-shell.stl") == b"solid shell"
 
 
+def test_version_is_on_the_board(repo: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """@relation(DEL-015, scope=function)"""
+    board = repo / "hardware" / "aa"
+    for suffix in ("sch", "pcb"):
+        (board / f"aa.kicad_{suffix}").write_text('(title_block (rev "1")) (property (rev "x"))', encoding="utf-8")
+    seen = {}
+
+    def fake_kicad(*args: str | Path) -> None:
+        source = Path(args[-1])
+        seen[source.suffix] = source.read_text(encoding="utf-8")
+        if "--exit-code-violations" not in args and "gerbers" not in args and "drill" not in args:
+            Path(args[args.index("--output") + 1]).write_text("", encoding="utf-8")
+
+    monkeypatch.setattr(export_hardware, "kicad", fake_kicad)
+    assert run(repo) == 0
+    expected = '(title_block (rev "v1.2.3")) (property (rev "x"))'
+    assert seen == {".kicad_sch": expected, ".kicad_pcb": expected}
+    # The files of the repository stay unchanged.
+    assert '(rev "1")' in (board / "aa.kicad_pcb").read_text(encoding="utf-8")
+
+
 def test_only_projects_named_like_their_directory_are_boards(repo: Path) -> None:
     """@relation(DEL-002, scope=function)"""
     (repo / "hardware" / "aa" / "test.kicad_pro").write_text("", encoding="utf-8")

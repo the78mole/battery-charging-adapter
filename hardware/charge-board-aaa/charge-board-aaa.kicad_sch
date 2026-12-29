@@ -6,8 +6,8 @@
 	(paper "A2")
 	(title_block
 		(title "AAA charge board, 12 cells in series")
-		(date "2026-12-27")
-		(rev "1")
+		(date "2026-12-29")
+		(rev "v0.2.0")
 		(company "the78mole/battery-charging-adapter")
 		(comment 1 "MIT License")
 	)

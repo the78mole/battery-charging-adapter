@@ -181,3 +181,23 @@ anders heißen als ihr Verzeichnis, werden ignoriert.
 
 Symbole und Footprints, die KiCad nicht mitbringt, müssen im Projekt liegen,
 damit sich die Platine auf jedem Rechner öffnen lässt.
+
+## Kontaktabdeckung
+
+`<platine>-guard.stl` füllt die Lücke zwischen den beiden Reihen der Zellhalter.
+Das Teil deckt die Lötfahnen, die Kontakte an den Stirnseiten und den größten Teil
+der Kontakte oben auf den Haltern ab, damit kein kleines Metallteil sie
+kurzschließt. Die Kontakte am oberen und unteren Platinenrand bleiben offen.
+
+Die Datei ist druckfertig und braucht keine Stützen. PETG passt besser als PLA,
+weil die Zellen warm werden. Gehalten wird das Teil von den beiden Schrauben in der
+Platinenmitte. Dort braucht es M3 x 10 mit Zylinderkopf statt M3 x 6, die Köpfe
+sitzen tief im Kunststoff. Alle Maße stehen in
+[`shell/contact_guard.scad`](shell/contact_guard.scad).
+
+## Version auf der Platine
+
+Auf der Vorderseite stehen die Version des Releases (vX.Y.Z) und ein Datum. Beides
+kommt aus dem Titelblock der Platine. `tools/export_hardware.py` trägt dort vor dem
+Export die Version des Releases ein. Wer von Hand aus KiCad exportiert, setzt die
+Revision selbst.

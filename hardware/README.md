@@ -171,3 +171,23 @@ with another name than their directory are ignored.
 
 Symbols and footprints that KiCad does not bring along must be in the project,
 so that the board opens on every computer.
+
+## Contact cover
+
+`<board>-guard.stl` fills the gap between the two rows of cell holders. It covers
+the solder tabs, the contacts on the end faces and most of the contacts on top of
+the holders, so that a small metal part cannot short them. The contacts at the
+upper and lower edge of the board stay open.
+
+The file is ready to print and needs no support material. PETG suits better than
+PLA, because the cells get warm. The two screws in the middle of the board hold
+the cover. They need to be M3 x 10 with a cylinder head instead of M3 x 6, and
+their heads sit deep in the plastic. All sizes are in
+[`shell/contact_guard.scad`](shell/contact_guard.scad).
+
+## Version on the board
+
+The front shows the version of the release (vX.Y.Z) and a date. Both come from the
+title block of the board. `tools/export_hardware.py` puts the version of the
+release there before the export. If you export from KiCad by hand, set the revision
+yourself.
