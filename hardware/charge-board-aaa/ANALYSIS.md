@@ -100,7 +100,7 @@ Calculated with openEMS 0.37.0 for 30 to 920 MHz, jumper at 12S. The model conta
 
 At 30 MHz the current follows the loop: from `J1` over the jumper, `B12` and the cells back to `-BATT`. The GND area below the cells carries a small part along with it. At 100 MHz more of it runs through the power tracks and the cell contacts. The picture shows no spot that would need a change. The simulation ran on the state before the three additional screw holes. They do not change the current path.
 
-**Checks:** the far-field calculation was tested with a loss-free wire of known radiation: 0.97 to 1.05 of the power fed in from 90 to 600 MHz. In the board model far field and power through the evaluation surface agree to 0.99 to 1.07. Below 90 MHz this check is too inaccurate, so the values there are only an estimate. The run was stopped after the energy had fallen by about 30 dB. Shortened further for comparison, the current at the source changes by about 1 dB at most.
+**Checks:** the far-field calculation was tested with a loss-free wire of known radiation: 0.97 to 1.05 of the power fed in from 90 to 600 MHz. In the board model far field and power through the evaluation surface agree to 0.99 to 1.07. Below 90 MHz this check is too inaccurate, so the values there are only an estimate. The run was stopped after the energy had fallen by about 30 dB. Shortened by another 10 % for comparison, the current at the source changes by about 1 dB at most.
 
 ### What the numbers do not say
 

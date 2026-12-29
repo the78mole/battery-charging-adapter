@@ -100,7 +100,7 @@ Gerechnet mit openEMS 0.37.0 für 30 bis 920 MHz, Jumper auf 12S. Das Modell ent
 
 Bei 30 MHz folgt der Strom der Schleife: von `J1` über den Jumper, `B12` und die Zellen zurück zu `-BATT`. Die GND-Fläche unter den Zellen nimmt einen kleinen Teil davon mit. Bei 100 MHz fließt mehr davon über die Power-Leitungen und die Zellenkontakte. Eine Stelle, die geändert werden müsste, zeigt das Bild nicht. Gerechnet wurde der Stand vor den drei zusätzlichen Bohrungen, sie ändern den Stromweg nicht.
 
-**Kontrollen:** Die Fernfeldrechnung wurde an einem verlustfreien Draht mit bekannter Abstrahlung geprüft: 0,97 bis 1,05 der eingespeisten Leistung von 90 bis 600 MHz. Im Platinenmodell stimmen Fernfeld und Leistung durch die Auswertefläche auf 0,99 bis 1,07 überein. Unter 90 MHz ist diese Kontrolle zu ungenau, die Werte dort sind deshalb nur eine Schätzung. Der Lauf endete, als die Energie um etwa 30 dB gefallen war. Zum Vergleich weiter gekürzt, ändert sich der Strom an der Quelle um höchstens etwa 1 dB.
+**Kontrollen:** Die Fernfeldrechnung wurde an einem verlustfreien Draht mit bekannter Abstrahlung geprüft: 0,97 bis 1,05 der eingespeisten Leistung von 90 bis 600 MHz. Im Platinenmodell stimmen Fernfeld und Leistung durch die Auswertefläche auf 0,99 bis 1,07 überein. Unter 90 MHz ist diese Kontrolle zu ungenau, die Werte dort sind deshalb nur eine Schätzung. Der Lauf endete, als die Energie um etwa 30 dB gefallen war. Zum Vergleich um weitere 10 % gekürzt, ändert sich der Strom an der Quelle um höchstens etwa 1 dB.
 
 ### Was die Zahlen nicht sagen
 

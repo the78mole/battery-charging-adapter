@@ -9,6 +9,8 @@ All values are calculated from the layout. Nothing has been measured yet.
 - **3 A over `JP1`:** the tracks stand it. The longest way (5S) has 57.9 mΩ, that is 0.17 V and 0.52 W.
 - **Cell voltages:** at 3 A the charger reads a cell at most 12 mV wrong because of the board (cell 1).
 - **2 A balance current:** the tracks stand it. The drop on a line is up to 0.26 V (cell 7), plus the PTC fuse.
+- **Radiation:** not critical. With 100 mVpp ripple at 2 MHz the calculated field stays 24 dB below the limit of CISPR 32 class B.
+
 ## Current distribution
 
 Direct current, 35 µm copper, 20 °C, 0.1 mm grid. Cell holders, jumper, plugs and cables are not included. At 60 °C the values are about 16 % higher.
@@ -83,6 +85,23 @@ With the jumper at 12S the current loop spans 74 cm² and has 0.37 µH. The ripp
 |---|---|---|
 | Loop on the board (±10 dB) | 56 dB | 50 dB |
 | Cables (±20 dB) | 33 dB | 27 dB |
+
+### Field simulation
+
+Calculated with openEMS 0.37.0 for 30 to 920 MHz, jumper at 12S. The model contains both copper layers with all power and balance tracks and areas, the twelve cells as metal bars, 30 cm of power, sensor and balance cable, the charger as a metal box and 1 m of supply cable behind it. The ripple source sits at the charger end of the power cable, with 0.1 Ω and 10 nH.
+
+![Calculated radiation and limit](analysis/radiation.png)
+
+| Switching frequency | Smallest distance to the limit | At | Smallest distance above 90 MHz | At |
+|---|---|---|---|---|
+| 1 MHz | 30 dB | 65 MHz | 33 dB | 90 MHz |
+| 2 MHz | 24 dB | 65 MHz | 27 dB | 90 MHz |
+
+![Surface current of the ripple at 30 and 100 MHz](analysis/hf-current.png)
+
+At 30 MHz the current follows the loop: from `J1` over the jumper, `B12` and the cells back to `-BATT`. The GND area below the cells carries a small part along with it. At 100 MHz more of it runs through the power tracks and the cell contacts. The picture shows no spot that would need a change.
+
+**Checks:** the far-field calculation was tested with a loss-free wire of known radiation: 0.97 to 1.05 of the power fed in from 90 to 600 MHz. In the board model far field and power through the evaluation surface agree to 1.00 to 1.11. Below 90 MHz this check is too inaccurate, so the values there are only an estimate. The run was stopped after the energy had fallen by about 30 dB. Shortened by another 10 % for comparison, the current at the source changes by about 1 dB at most.
 
 ### What the numbers do not say
 

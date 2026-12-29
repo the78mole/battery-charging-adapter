@@ -9,6 +9,8 @@ Alle Werte sind aus dem Layout gerechnet, gemessen wurde noch nichts.
 - **3 A über `JP1`:** Die Leiterbahnen halten das aus. Der ungünstigste Weg (5S) hat 57,9 mΩ, das sind 0,17 V und 0,52 W.
 - **Zellenspannungen:** Bei 3 A liest das Ladegerät eine Zelle wegen der Platine höchstens 12 mV falsch (Zelle 1).
 - **2 A Balancerstrom:** Die Leiterbahnen halten das aus. Auf einer Leitung fallen bis 0,26 V ab (Zelle 7), dazu kommt die Polyfuse.
+- **Abstrahlung:** unkritisch. Bei 100 mVpp Restwelligkeit und 2 MHz bleibt das gerechnete Feld 24 dB unter dem Grenzwert von CISPR 32 Klasse B.
+
 ## Stromverteilung
 
 Gleichstrom, 35 µm Kupfer, 20 °C, Raster 0,1 mm. Zellhalter, Jumper, Stecker und Kabel sind nicht enthalten. Bei 60 °C liegen die Werte um etwa 16 % höher.
@@ -83,6 +85,23 @@ Mit Jumper auf 12S umfasst die Stromschleife 74 cm² und hat 0,37 µH. Die Welli
 |---|---|---|
 | Schleife auf der Platine (±10 dB) | 56 dB | 50 dB |
 | Kabel (±20 dB) | 33 dB | 27 dB |
+
+### Feldsimulation
+
+Gerechnet mit openEMS 0.37.0 für 30 bis 920 MHz, Jumper auf 12S. Das Modell enthält beide Kupferlagen mit allen Power- und Balancer-Leitungen und Flächen, die zwölf Zellen als Metallstäbe, je 30 cm Leistungs-, Sensor- und Balancer-Kabel, das Ladegerät als Metallkasten und dahinter 1 m Versorgungskabel. Die Welligkeit wird am Ladegerät in das Leistungskabel eingespeist, mit 0,1 Ω und 10 nH.
+
+![Gerechnete Abstrahlung und Grenzwert](analysis/radiation_de.png)
+
+| Schaltfrequenz | Kleinster Abstand zum Grenzwert | Bei | Kleinster Abstand ab 90 MHz | Bei |
+|---|---|---|---|---|
+| 1 MHz | 30 dB | 65 MHz | 33 dB | 90 MHz |
+| 2 MHz | 24 dB | 65 MHz | 27 dB | 90 MHz |
+
+![Flächenstrom der Welligkeit bei 30 und 100 MHz](analysis/hf-current_de.png)
+
+Bei 30 MHz folgt der Strom der Schleife: von `J1` über den Jumper, `B12` und die Zellen zurück zu `-BATT`. Die GND-Fläche unter den Zellen nimmt einen kleinen Teil davon mit. Bei 100 MHz fließt mehr davon über die Power-Leitungen und die Zellenkontakte. Eine Stelle, die geändert werden müsste, zeigt das Bild nicht.
+
+**Kontrollen:** Die Fernfeldrechnung wurde an einem verlustfreien Draht mit bekannter Abstrahlung geprüft: 0,97 bis 1,05 der eingespeisten Leistung von 90 bis 600 MHz. Im Platinenmodell stimmen Fernfeld und Leistung durch die Auswertefläche auf 1,00 bis 1,11 überein. Unter 90 MHz ist diese Kontrolle zu ungenau, die Werte dort sind deshalb nur eine Schätzung. Der Lauf endete, als die Energie um etwa 30 dB gefallen war. Zum Vergleich um weitere 10 % gekürzt, ändert sich der Strom an der Quelle um höchstens etwa 1 dB.
 
 ### Was die Zahlen nicht sagen
 
