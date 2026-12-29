@@ -205,3 +205,26 @@ Kommentar: [Claude] Mit der Unterschale ergänzt.
 RELATIONS:
 - TYPE: Parent
   VALUE: UR-010
+
+[REQUIREMENT]
+MID: b385d7c778bf4187883b854b94427a08
+UID: DEL-015
+STATUS: Verified
+STAGE: Base
+TITLE: Version on the board
+STATEMENT: >>>
+The production files of a board must show the version of the release on the silkscreen, in the form vX.Y.Z.
+<<<
+COMMENT: >>>
+[Claude] A printed board can then be traced back to its release.
+<<<
+COMMENT: >>>
+[DE] Version auf der Platine
+
+Aussage: Die Fertigungsdaten einer Platine müssen im Aufdruck die Version des Releases in der Form vX.Y.Z zeigen.
+
+Kommentar: [Claude] Eine gefertigte Platine lässt sich damit ihrem Release zuordnen.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: UR-010

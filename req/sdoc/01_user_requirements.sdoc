@@ -299,14 +299,14 @@ STATEMENT: >>>
 The boards must carry charge and discharge currents up to 1C of the cells, but not more than 3 A.
 <<<
 COMMENT: >>>
-[Claude] Specified by the user. 3 A is the limit of the jumper. Fuses are ruled out by the user because they distort the measurement. Not measured yet.
+[Claude] Specified by the user. 3 A is the limit of the jumper. The user rules out fuses in this path because they distort the measurement; the balance lines have places for PTC fuses. Not measured yet.
 <<<
 COMMENT: >>>
 [DE] Strom bis 1C und 3 A
 
 Aussage: Die Platinen müssen Lade- und Entladeströme bis 1C der Zellen tragen, aber höchstens 3 A.
 
-Kommentar: [Claude] Vom Nutzer vorgegeben. 3 A ist die Grenze des Jumpers. Sicherungen hat der Nutzer ausgeschlossen, weil sie die Messung verfälschen. Noch nicht gemessen.
+Kommentar: [Claude] Vom Nutzer vorgegeben. 3 A ist die Grenze des Jumpers. Sicherungen in diesem Pfad hat der Nutzer ausgeschlossen, weil sie die Messung verfälschen; in den Balancer-Leitungen gibt es Plätze für PTC-Sicherungen. Noch nicht gemessen.
 <<<
 
 [REQUIREMENT]
